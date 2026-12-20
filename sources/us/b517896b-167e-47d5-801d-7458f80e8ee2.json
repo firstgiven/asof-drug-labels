@@ -1,5 +1,5 @@
 {
-  "history_title": "RIZATRIPTAN BENZOATE TABLET [CREEKWOOD PHARMACEUTICALS LLC]",
+  "history_title": null,
   "inn": "rizatriptan",
   "listed_versions": [
     {
@@ -13,12 +13,17 @@
     {
       "published_date": "2025-11-17",
       "version": 3
+    },
+    {
+      "published_date": "2026-12-17",
+      "version": 4
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-20",
   "setid": "b517896b-167e-47d5-801d-7458f80e8ee2",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2023-09-13",
@@ -37,6 +42,13 @@
       "sha256": "98745b4249792c0a7aff4bf8e25e940b09579cb0c78c34412bd0284fc514a3cb",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=b517896b-167e-47d5-801d-7458f80e8ee2&version=3",
       "version": 3
+    },
+    {
+      "added": "2026-12-20",
+      "published_date": "2026-12-17",
+      "sha256": "3aed87b674e1db0414fdbb7e955c015a76663e292ed53da89b56890862d33260",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1004839",
+      "version": 4
     }
   ]
 }

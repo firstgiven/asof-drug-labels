@@ -1,0 +1,388 @@
+{
+  "dailymed_db_published": "Dec 18, 2026 07:52:36PM EST",
+  "date": "2026-12-20",
+  "dry_run": false,
+  "eu": {
+    "appended_count": 0,
+    "batches": [],
+    "capture": {
+      "changed": [],
+      "date": "2026-12-20",
+      "fetch_failed": [],
+      "new": [],
+      "pdf_changed": [],
+      "pi_downloaded": [],
+      "previous": "2026-12-19",
+      "products": 206,
+      "removed": []
+    },
+    "capture_problems": {
+      "EMEA-H-C-006139": {
+        "no-pi-document": "no product-information document in the EPAR documents JSON"
+      }
+    },
+    "commits": 4426,
+    "decisions": [],
+    "head_after": "bce95579f8366ebf59ef94a855d044e150edcde0",
+    "head_before": "bce95579f8366ebf59ef94a855d044e150edcde0",
+    "pending": [],
+    "pending_annexes": [],
+    "problems": {},
+    "record_to": "2026-12-11",
+    "watch": []
+  },
+  "manifest": {
+    "eu": {
+      "build_date": "2026-12-19",
+      "commits": 4426,
+      "head": "bce95579f8366ebf59ef94a855d044e150edcde0",
+      "record_to": "2026-12-11"
+    },
+    "us": {
+      "build_date": "2026-12-20",
+      "commits": 47806,
+      "head": "0809510f6b973ac2c4db4aa0581798f7f9a54ba7",
+      "record_to": "2026-12-18"
+    }
+  },
+  "readme": "written",
+  "run": {
+    "batch": {
+      "eu": "2026-12-20",
+      "us": "2026-12-20"
+    },
+    "budget": 5957,
+    "date": "2026-12-20",
+    "eu_crosswalk": {},
+    "mode": "network",
+    "requests": {
+      "dailymed.nlm.nih.gov": 3984,
+      "ec.europa.eu": 206,
+      "www.ema.europa.eu": 2
+    },
+    "requests_total": 4192,
+    "seconds": 2120.9,
+    "started": "2026-12-20T11:30:33Z",
+    "sweep_retries": {
+      "from": "2026-11-20",
+      "resolved": [],
+      "retried": []
+    },
+    "transient_retries": {
+      "count": 0,
+      "statuses": {}
+    }
+  },
+  "summary": "Daily update 2026-12-20: 11 US versions, 0 EU decisions appended; US record to 2026-12-18, EU record to 2026-12-11",
+  "sweep": true,
+  "tags": {
+    "eu": {
+      "commit": "bce95579f8366ebf59ef94a855d044e150edcde0",
+      "object": "14f5af6fe53e32c9afc2ef49ad3d28c99179e9de",
+      "tag": "daily/2026-12-20"
+    },
+    "us": {
+      "commit": "0809510f6b973ac2c4db4aa0581798f7f9a54ba7",
+      "object": "39ad6ddd0ac26a4cf345264909a71f1319b16cef",
+      "tag": "daily/2026-12-20"
+    }
+  },
+  "us": {
+    "appended": [
+      {
+        "added": "2026-12-20",
+        "commit": "1a705244d31da021c4cd38c6a2b241970a84c2db",
+        "inn": "clonidine",
+        "published_date": "2026-12-14",
+        "setid": "e93324f1-ad83-7bbe-e053-2995a90a8c9e",
+        "title": null,
+        "version": 3
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "a9b21696ef388c165f857abac0546bedaceb1031",
+        "inn": "amlodipine",
+        "published_date": "2026-12-14",
+        "setid": "efd9eda5-f497-45a3-ae13-dee729add999",
+        "title": null,
+        "version": 7
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "83c94f39b891547c6781cf19428f9c1f8909d50a",
+        "inn": "hydroxyurea",
+        "published_date": "2026-12-17",
+        "setid": "6053c775-68de-45e4-9af9-33b18fd0e140",
+        "title": null,
+        "version": 22
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "2624e5344833b1f3c840e209d47c728fe043b906",
+        "inn": "sulfamethoxazole",
+        "published_date": "2026-12-17",
+        "setid": "640f5b0c-748d-4a68-a1de-59cc3e00ed49",
+        "title": null,
+        "version": 7
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "a91901ead71c52fad1202d221d562486b2681213",
+        "inn": "doxorubicin",
+        "published_date": "2026-12-17",
+        "setid": "6bcde92b-e584-4919-866a-68847ea201ba",
+        "title": null,
+        "version": 6
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "e8187df3ab42a7d1aa4d77a7f9c21c4dac761ed3",
+        "inn": "hydroxyurea",
+        "published_date": "2026-12-17",
+        "setid": "a9494409-3571-4a81-9ad3-15ef7cb636a2",
+        "title": null,
+        "version": 25
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "2c380310bad0e12355c6ca054e8291659da8c9c2",
+        "inn": "rizatriptan",
+        "published_date": "2026-12-17",
+        "setid": "b517896b-167e-47d5-801d-7458f80e8ee2",
+        "title": null,
+        "version": 4
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "ebe2232099c01902c51cb62f28293383f7edaa7a",
+        "inn": "diltiazem",
+        "published_date": "2026-12-18",
+        "setid": "1042fa13-e6af-46b9-8008-6c941f0978b1",
+        "title": null,
+        "version": 26
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "d68e441fb86147b1071fbb35c67300881a6ee148",
+        "inn": "palonosetron",
+        "published_date": "2026-12-18",
+        "setid": "6e60d03d-eae6-4924-a507-e77ea077c1ab",
+        "title": null,
+        "version": 6
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "aee22e30f9a3832cb451bde39220cdb00df3b4f2",
+        "inn": "methocarbamol",
+        "published_date": "2026-12-18",
+        "setid": "bc925726-4949-4647-bce8-e1180d36abe4",
+        "title": null,
+        "version": 6
+      },
+      {
+        "added": "2026-12-20",
+        "commit": "0809510f6b973ac2c4db4aa0581798f7f9a54ba7",
+        "inn": "ursodiol",
+        "published_date": "2026-12-18",
+        "setid": "e8fc4fc2-fe5c-4cba-b6e0-5ceaf2157a61",
+        "title": null,
+        "version": 20
+      }
+    ],
+    "appended_count": 11,
+    "batches": [
+      "2026-12-20"
+    ],
+    "candidates": [
+      {
+        "action": "pinned",
+        "inn": "emtricitabine",
+        "pinned_max": 15,
+        "published_date": "2026-12-18",
+        "setid": "06f66e98-e6ee-4538-9506-6c1282cc14c1",
+        "title": "DESCOVY (EMTRICITABINE AND TENOFOVIR ALAFENAMIDE) TABLET [GILEAD SCIENCES, INC.]",
+        "version": 15
+      },
+      {
+        "action": "pinned",
+        "inn": "bictegravir",
+        "pinned_max": 2,
+        "published_date": "2026-12-18",
+        "setid": "072a3c7e-33fb-4a87-ba21-3d8dad3f5c48",
+        "title": "BIXLENVO (BICTEGRAVIR/LENACAPAVIR) TABLET, FILM COATED [GILEAD SCIENCES, INC.]",
+        "version": 2
+      },
+      {
+        "action": "pinned",
+        "inn": "rufinamide",
+        "pinned_max": 46,
+        "published_date": "2026-12-18",
+        "setid": "0a3fa925-1abd-458a-bd57-4ae780a1ef2d",
+        "title": "BANZEL (RUFINAMIDE) TABLET, FILM COATED BANZEL (RUFINAMIDE) SUSPENSION [EISAI INC.]",
+        "version": 46
+      },
+      {
+        "action": "pinned",
+        "inn": "paroxetine",
+        "pinned_max": 7,
+        "published_date": "2026-12-18",
+        "setid": "118320de-0632-4139-8b13-7428b41da0ac",
+        "title": "PAROXETINE (PAROXETINE HYDROCHLORIDE) TABLET, FILM COATED [NORTHSTAR RX LLC]",
+        "version": 7
+      },
+      {
+        "action": "pinned",
+        "inn": "bortezomib",
+        "pinned_max": 37,
+        "published_date": "2026-12-18",
+        "setid": "1521d321-e724-4ffc-adad-34bf4f44fac7",
+        "title": "VELCADE (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+        "version": 37
+      },
+      {
+        "action": "pinned",
+        "inn": "oxaliplatin",
+        "pinned_max": 9,
+        "published_date": "2026-12-18",
+        "setid": "29a5d098-bfa7-4a65-bb4f-5daa1fef1c2f",
+        "title": "OXALIPLATIN INJECTION, SOLUTION [SAGENT PHARMACEUTICALS]",
+        "version": 9
+      },
+      {
+        "action": "pinned",
+        "inn": "ondansetron",
+        "pinned_max": 5,
+        "published_date": "2026-12-18",
+        "setid": "4c74336c-11ec-420a-80e1-d8e4a8f1c46d",
+        "title": "ONDANSETRON TABLET, ORALLY DISINTEGRATING [CHARTWELL RX, LLC]",
+        "version": 5
+      },
+      {
+        "action": "pinned",
+        "inn": "febuxostat",
+        "pinned_max": 18,
+        "published_date": "2026-12-18",
+        "setid": "54de10ef-fe5f-4930-b91d-6bbb04c664bd",
+        "title": "ULORIC (FEBUXOSTAT) TABLET [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+        "version": 18
+      },
+      {
+        "action": "pinned",
+        "inn": "labetalol",
+        "pinned_max": 12,
+        "published_date": "2026-12-18",
+        "setid": "733d6e32-ac90-4796-bf25-9d5887c897a5",
+        "title": "LABETALOL HYDROCHLORIDE TABLET, FILM COATED [METHOD PHARMACEUTICALS, LLC]",
+        "version": 12
+      },
+      {
+        "action": "pinned",
+        "inn": "donepezil",
+        "pinned_max": 34,
+        "published_date": "2026-12-18",
+        "setid": "98e451e1-e4d7-4439-a675-c5457ba20975",
+        "title": "ARICEPT (DONEPEZIL HYDROCHLORIDE) TABLET, FILM COATED ARICEPT ODT (DONEPEZIL HYDROCHLORIDE) TABLET, ORALLY DISINTEGRATING [EISAI INC.]",
+        "version": 34
+      },
+      {
+        "action": "pinned",
+        "inn": "alendronate",
+        "pinned_max": 28,
+        "published_date": "2026-12-18",
+        "setid": "a24fd39c-34a7-4de2-9439-781e612189ca",
+        "title": "ALENDRONATE (ALENDRONATE SODIUM) TABLET [HANGZHOU MINSHENG BINJIANG PHARMACEUTICAL CO., LTD.]",
+        "version": 28
+      },
+      {
+        "action": "pinned",
+        "inn": "folic-acid",
+        "pinned_max": 9,
+        "published_date": "2026-12-18",
+        "setid": "b9c315ff-cecb-8b75-e053-2995a90aa204",
+        "title": "FOLIC ACID TABLET [METHOD PHARMACEUTICALS, LLC]",
+        "version": 9
+      },
+      {
+        "action": "pinned",
+        "inn": "halobetasol",
+        "pinned_max": 5,
+        "published_date": "2026-12-18",
+        "setid": "d4bbb66a-3f9d-4091-b1b0-1cbc908432d3",
+        "title": "BRYHALI (HALOBETASOL PROPIONATE) LOTION [BAUSCH HEALTH US, LLC]",
+        "version": 5
+      },
+      {
+        "action": "pinned",
+        "inn": "phentermine",
+        "pinned_max": 2,
+        "published_date": "2026-12-18",
+        "setid": "d70f0be3-fcc7-4a1d-9a82-bb1bb21a1528",
+        "title": "PHENTERMINE HYDROCHLORIDE TABLET [CHARTWELL RX, LLC]",
+        "version": 2
+      },
+      {
+        "action": "pinned",
+        "inn": "clindamycin",
+        "pinned_max": 42,
+        "published_date": "2026-12-18",
+        "setid": "df9a2a41-b132-4f43-8940-b2d773b1369a",
+        "title": "CLEOCIN HYDROCHLORIDE (CLINDAMYCIN HYDROCHLORIDE) CAPSULE [PHARMACIA & UPJOHN COMPANY LLC]",
+        "version": 42
+      },
+      {
+        "action": "pinned",
+        "inn": "natalizumab",
+        "pinned_max": 14,
+        "published_date": "2026-12-18",
+        "setid": "ef653c36-dd4b-4e71-9d2d-40b8fea24b67",
+        "title": "TYRUKO (NATALIZUMAB-SZTN) INJECTION [SANDOZ INC]",
+        "version": 14
+      },
+      {
+        "action": "pinned",
+        "inn": "metoprolol",
+        "pinned_max": 12,
+        "published_date": "2026-12-18",
+        "setid": "f3817543-544a-4afa-ac7c-c1b48c1307c2",
+        "title": "METOPROLOL TARTRATE INJECTION, SOLUTION [SAGENT PHARMACEUTICALS]",
+        "version": 12
+      },
+      {
+        "action": "pinned",
+        "inn": "pegfilgrastim",
+        "pinned_max": 162,
+        "published_date": "2026-12-18",
+        "setid": "fdfe5d72-6b80-435a-afa4-c5d74dd852ce",
+        "title": "NEULASTA (PEGFILGRASTIM) KIT NEULASTA (PEGFILGRASTIM) INJECTION NEULASTA (PEGFILGRASTIM) SOLUTION [AMGEN, INC]",
+        "version": 162
+      }
+    ],
+    "commits": 47806,
+    "head_after": "0809510f6b973ac2c4db4aa0581798f7f9a54ba7",
+    "head_before": "3432276a32311d1639c20cef6305d34ae44264f2",
+    "listing": {
+      "db_published_date": "Dec 18, 2026 07:52:36PM EST",
+      "from": "2026-12-18",
+      "pages": 3,
+      "rows": 247,
+      "total_elements": 247
+    },
+    "not_committed": [],
+    "problems": {},
+    "record_to": "2026-12-18",
+    "record_to_before": "2026-12-18",
+    "retired": [
+      "1042fa13-e6af-46b9-8008-6c941f0978b1",
+      "6053c775-68de-45e4-9af9-33b18fd0e140",
+      "640f5b0c-748d-4a68-a1de-59cc3e00ed49",
+      "6bcde92b-e584-4919-866a-68847ea201ba",
+      "6e60d03d-eae6-4924-a507-e77ea077c1ab",
+      "a9494409-3571-4a81-9ad3-15ef7cb636a2",
+      "b517896b-167e-47d5-801d-7458f80e8ee2",
+      "bc925726-4949-4647-bce8-e1180d36abe4",
+      "e8fc4fc2-fe5c-4cba-b6e0-5ceaf2157a61",
+      "e93324f1-ad83-7bbe-e053-2995a90a8c9e",
+      "efd9eda5-f497-45a3-ae13-dee729add999"
+    ]
+  }
+}

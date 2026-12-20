@@ -1,5 +1,5 @@
 {
-  "history_title": "SULFAMETHOXAZOLE AND TRIMETHOPRIM INJECTION, SOLUTION, CONCENTRATE [TEVA PARENTERAL MEDICINES, INC.]",
+  "history_title": null,
   "inn": "sulfamethoxazole",
   "listed_versions": [
     {
@@ -17,12 +17,17 @@
     {
       "published_date": "2025-06-16",
       "version": 6
+    },
+    {
+      "published_date": "2026-12-17",
+      "version": 7
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-20",
   "setid": "640f5b0c-748d-4a68-a1de-59cc3e00ed49",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2020-06-30",
@@ -47,6 +52,13 @@
       "sha256": "dc2504d7e87c021b95e060695c601128bbf36fc83a3c1b8dfc1eb5941802896e",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=640f5b0c-748d-4a68-a1de-59cc3e00ed49&version=6",
       "version": 6
+    },
+    {
+      "added": "2026-12-20",
+      "published_date": "2026-12-17",
+      "sha256": "dfb620afde30f34160a08c04fa06dffe40cea86f8d8b9d7daa1ffb78fa44c78e",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1004728",
+      "version": 7
     }
   ]
 }

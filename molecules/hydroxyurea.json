@@ -120,6 +120,7 @@
       "setid": "6053c775-68de-45e4-9af9-33b18fd0e140",
       "source": "openfda",
       "spl_version": 21,
+      "status": "retired",
       "title": "HYDREA (HYDROXYUREA) CAPSULE [H2-PHARMA LLC]",
       "upload_date": "2026-01-28"
     },
@@ -228,6 +229,7 @@
       "setid": "a9494409-3571-4a81-9ad3-15ef7cb636a2",
       "source": "openfda",
       "spl_version": 24,
+      "status": "retired",
       "title": "DROXIA (HYDROXYUREA) CAPSULE [H2-PHARMA LLC]",
       "upload_date": "2026-01-29"
     },

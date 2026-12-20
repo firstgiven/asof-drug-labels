@@ -1,5 +1,5 @@
 {
-  "history_title": "DOXORUBICIN HYDROCHLORIDE INJECTION, SOLUTION [SUN PHARMACEUTICAL INDUSTRIES, INC.]",
+  "history_title": null,
   "inn": "doxorubicin",
   "listed_versions": [
     {
@@ -17,12 +17,17 @@
     {
       "published_date": "2022-01-18",
       "version": 5
+    },
+    {
+      "published_date": "2026-12-17",
+      "version": 6
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-20",
   "setid": "6bcde92b-e584-4919-866a-68847ea201ba",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2012-02-21",
@@ -47,6 +52,13 @@
       "sha256": "84f3a4abf2d179688b9e8606bb5ea3c8bb9168183ff74ffdfc7b5b9588c8d837",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=6bcde92b-e584-4919-866a-68847ea201ba&version=5",
       "version": 5
+    },
+    {
+      "added": "2026-12-20",
+      "published_date": "2026-12-17",
+      "sha256": "56c6ef362c69726dcdc4f5117601cd839ab5eb1c62c8058b38c6f47dbdc8bcc7",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1004739",
+      "version": 6
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "history_title": "AMLODIPINE BESYLATE TABLET [EXELAN PHARMACEUTICALS, INC.]",
+  "history_title": null,
   "inn": "amlodipine",
   "listed_versions": [
     {
@@ -25,12 +25,17 @@
     {
       "published_date": "2023-03-24",
       "version": 6
+    },
+    {
+      "published_date": "2026-12-14",
+      "version": 7
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-20",
   "setid": "efd9eda5-f497-45a3-ae13-dee729add999",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2011-10-18",
@@ -67,6 +72,13 @@
       "sha256": "5152e80ca5ec45cd51ab9dbb607b720320b688ee948a4b4725c4d486adb2e00b",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=efd9eda5-f497-45a3-ae13-dee729add999&version=6",
       "version": 6
+    },
+    {
+      "added": "2026-12-20",
+      "published_date": "2026-12-14",
+      "sha256": "ed179920fb4300d40a1d7de3f02eee933dc332dad210b84091258ea9a87640dc",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1003837",
+      "version": 7
     }
   ]
 }

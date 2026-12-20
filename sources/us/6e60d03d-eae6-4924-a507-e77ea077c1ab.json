@@ -1,5 +1,5 @@
 {
-  "history_title": "PALONOSETRON HYDROCHLORIDE INJECTION, SOLUTION [SAGENT PHARMACEUTICALS]",
+  "history_title": null,
   "inn": "palonosetron",
   "listed_versions": [
     {
@@ -9,12 +9,17 @@
     {
       "published_date": "2021-05-03",
       "version": 5
+    },
+    {
+      "published_date": "2026-12-18",
+      "version": 6
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-20",
   "setid": "6e60d03d-eae6-4924-a507-e77ea077c1ab",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2018-09-20",
@@ -27,6 +32,13 @@
       "sha256": "b8035fd6243c8c4ed16e82b3cf67e525513f4b8806b4afb9764d374bc75491b4",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=6e60d03d-eae6-4924-a507-e77ea077c1ab&version=5",
       "version": 5
+    },
+    {
+      "added": "2026-12-20",
+      "published_date": "2026-12-18",
+      "sha256": "27933979e21fa1e59069ff7ac25d533eba090c1d07a546a6a6aee33109f0b973",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1005166",
+      "version": 6
     }
   ]
 }

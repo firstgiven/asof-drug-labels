@@ -1,5 +1,5 @@
 {
-  "history_title": "CARDIZEM CD (DILTIAZEM HYDROCHLORIDE) CAPSULE, COATED, EXTENDED RELEASE [BAUSCH HEALTH US LLC]",
+  "history_title": null,
   "inn": "diltiazem",
   "listed_versions": [
     {
@@ -85,12 +85,17 @@
     {
       "published_date": "2025-12-12",
       "version": 25
+    },
+    {
+      "published_date": "2026-12-18",
+      "version": 26
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-20",
   "setid": "1042fa13-e6af-46b9-8008-6c941f0978b1",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2011-12-05",
@@ -217,6 +222,13 @@
       "sha256": "b18a6f7b587e1713b890f7f7d901df054ebb4fdc9a2fe24bb011bd4b8a092dbe",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=1042fa13-e6af-46b9-8008-6c941f0978b1&version=25",
       "version": 25
+    },
+    {
+      "added": "2026-12-20",
+      "published_date": "2026-12-18",
+      "sha256": "d617e606300664688115d406f20be3a198e46690e3a6af0c35f81d4176e8c362",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1005025",
+      "version": 26
     }
   ]
 }

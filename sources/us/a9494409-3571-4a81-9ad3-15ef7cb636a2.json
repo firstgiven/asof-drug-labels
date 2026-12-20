@@ -1,5 +1,5 @@
 {
-  "history_title": "DROXIA (HYDROXYUREA) CAPSULE [H2-PHARMA LLC]",
+  "history_title": null,
   "inn": "hydroxyurea",
   "listed_versions": [
     {
@@ -25,12 +25,17 @@
     {
       "published_date": "2026-01-29",
       "version": 24
+    },
+    {
+      "published_date": "2026-12-17",
+      "version": 25
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-20",
   "setid": "a9494409-3571-4a81-9ad3-15ef7cb636a2",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2022-10-14",
@@ -67,6 +72,13 @@
       "sha256": "9c505db4cdc91980383800dbd21fe1228288d72a84c5474cee51038e5c564ddd",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=a9494409-3571-4a81-9ad3-15ef7cb636a2&version=24",
       "version": 24
+    },
+    {
+      "added": "2026-12-20",
+      "published_date": "2026-12-17",
+      "sha256": "a0cdb28505276597d0c76632bc9ccdf28e0b2416165a9ba30400e9be6f512538",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1004820",
+      "version": 25
     }
   ]
 }

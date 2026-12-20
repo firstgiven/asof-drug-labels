@@ -1,5 +1,5 @@
 {
-  "history_title": "HYDREA (HYDROXYUREA) CAPSULE [H2-PHARMA LLC]",
+  "history_title": null,
   "inn": "hydroxyurea",
   "listed_versions": [
     {
@@ -17,12 +17,17 @@
     {
       "published_date": "2026-01-28",
       "version": 21
+    },
+    {
+      "published_date": "2026-12-17",
+      "version": 22
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-20",
   "setid": "6053c775-68de-45e4-9af9-33b18fd0e140",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2022-10-14",
@@ -47,6 +52,13 @@
       "sha256": "cad0c3f45e32c291faf593232e671b0518aee7f49ab501364ad36d40a8614613",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=6053c775-68de-45e4-9af9-33b18fd0e140&version=21",
       "version": 21
+    },
+    {
+      "added": "2026-12-20",
+      "published_date": "2026-12-17",
+      "sha256": "1d9e2eb05d72d84199031458a04ce99e268994d0903a5d2fa7304dfd440b9500",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1004693",
+      "version": 22
     }
   ]
 }
