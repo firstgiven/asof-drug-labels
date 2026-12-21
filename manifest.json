@@ -3,14 +3,14 @@
   "corpora": {
     "eu": {
       "attribution": "Source: European Commission, Union Register of medicinal products, and the European Medicines Agency (EMA)",
-      "build_date": "2026-12-19",
+      "build_date": "2026-12-21",
       "changes": "Converted from PDF to Markdown and split into one file per QRD section, one sentence per line; wording intended to be unchanged; automated conversion can introduce errors; the pinned source file (Source-URL, Source-SHA256) is authoritative; where this copy differs from the Annex I PDF published by the European Commission in the Union Register, the official text prevails.",
-      "commits": 4426,
+      "commits": 4431,
       "contact": "legal@particula.tech",
       "converter": "eu_qrd 4 (PyMuPDF 1.27.2.2)",
       "corrigenda": 59,
       "date_rule": "'on date X' is the newest Annex I whose Commission decision date (Effective-Date) is on or before X; a corrected annex counts from the date of the decision it corrects",
-      "head": "bce95579f8366ebf59ef94a855d044e150edcde0",
+      "head": "290a533dc4476728420f5a294015324e04806fd4",
       "history_types": {
         "in-force": 206
       },
@@ -19,7 +19,7 @@
       "notice_file": "NOTICE.md at the corpus root, written in the first commit",
       "products": 206,
       "record_from": "1996-02-14",
-      "record_to": "2026-12-11",
+      "record_to": "2026-12-17",
       "removed_products": 0,
       "scope": "English Annex I (summary of product characteristics) of every Commission decision of one reference product per molecule, one file per QRD section",
       "sources": [
@@ -66,7 +66,7 @@
       ]
     }
   },
-  "generated": "2026-12-20T12:05:53Z",
+  "generated": "2026-12-21T14:03:55Z",
   "independence": "Independent project by Particula Tech. Product names are trade marks of their respective owners and are used only to identify the medicines whose labels are reproduced. No affiliation with, or endorsement by, any manufacturer, FDA, NLM, EMA or the European Commission is claimed. No logos, pack shots or brand typography are used.",
   "molecules": 503,
   "project": "Particula-Tech/asof-drug-labels",

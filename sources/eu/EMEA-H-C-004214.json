@@ -1233,26 +1233,93 @@
       "text_chars": 4250,
       "type": "Centralised - Yearly update",
       "url": "https://ec.europa.eu/health/documents/community-register/2026/20260420169345/anx_169345_en.pdf"
+    },
+    {
+      "added": "2026-12-21",
+      "annex_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "closed": "2026-12-10",
+      "decision_date": "2026-12-09",
+      "decision_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "decision_number": "(2026) 9344",
+      "ema_number": "EMA/R/0000350878",
+      "fetched": "2026-12-21T14:03:01Z",
+      "fetched_url": "https://ec.europa.eu/health/documents/community-register/2026/20261209171066/anx_171066_en.pdf",
+      "procedure_id": "171066",
+      "reason": null,
+      "remark": null,
+      "sha256": "13a5a328e2fca5b909cc709299865f53d49a0283f45687fe619e0fb9003a5367",
+      "size": 1160271,
+      "status": "fetched",
+      "type": "Centralised - Renewal",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261209171066/anx_171066_en.pdf"
     }
   ],
   "dir": "EMEA-H-C-004214",
   "ema_product_number": "EMEA/H/C/004214",
   "eu_number": "EU/1/17/1178",
   "h_page": {
-    "fetched": "2026-11-01T12:51:58Z",
-    "sha256": "5d89921183d6fde23733cd60c5b5e0b63402e58b6d4b25cc76975d2e056819d3",
-    "size": 51908,
+    "fetched": "2026-12-21T14:02:57Z",
+    "sha256": "b43ccce0fc88181bdb7220e6d1b00133ce84f859664647d9bda80d7b08ea01d0",
+    "size": 53576,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h1178.htm"
   },
   "inn": "tofacitinib",
   "name": "Xeljanz",
   "problems": [],
   "procedure_counts": {
-    "carried_by_later_decision": 22,
+    "carried_by_later_decision": 24,
     "decisions_without_annex_files": 1,
-    "procedures": 42,
-    "with_annex_files": 17,
-    "with_decision": 18
+    "procedures": 43,
+    "with_annex_files": 18,
+    "with_decision": 19
   },
   "procedures": [
     {
@@ -5356,8 +5423,8 @@
       "remark": null,
       "type": "Centralised - Variation",
       "updated_by": {
-        "date": null,
-        "number": null
+        "date": "2026-12-09",
+        "number": "(2026) 9344"
       }
     },
     {
@@ -5378,6 +5445,215 @@
       },
       "remark": null,
       "type": "Centralised - Variation",
+      "updated_by": {
+        "date": "2026-12-09",
+        "number": "(2026) 9344"
+      }
+    },
+    {
+      "closed": "2026-12-10",
+      "decision": {
+        "date": "2026-12-09",
+        "number": "(2026) 9344"
+      },
+      "ema_number": "EMA/R/0000350878",
+      "files_anx": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "files_dec": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "id": "171066",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - Renewal",
       "updated_by": {
         "date": null,
         "number": null
@@ -5475,7 +5751,7 @@
     "inn": "Tofacitinib",
     "mah": "Pfizer Europe MA EEIG",
     "name": "Xeljanz",
-    "regenerated": "2026/07/27 09:05:34",
+    "regenerated": "2026/12/21 09:29:46",
     "status": "ACTIVE"
   }
 }

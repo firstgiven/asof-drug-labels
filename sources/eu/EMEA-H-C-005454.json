@@ -813,15 +813,82 @@
       "text_chars": 5209,
       "type": "Centralised - Variation",
       "url": "https://ec.europa.eu/health/documents/community-register/2026/20260220168824/anx_168824_en.pdf"
+    },
+    {
+      "added": "2026-12-21",
+      "annex_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "closed": "2026-12-18",
+      "decision_date": "2026-12-17",
+      "decision_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "decision_number": "(2026) 9648",
+      "ema_number": "EMA/VR/0000369231",
+      "fetched": "2026-12-21T14:03:12Z",
+      "fetched_url": "https://ec.europa.eu/health/documents/community-register/2026/20261217171891/anx_171891_en.pdf",
+      "procedure_id": "171891",
+      "reason": null,
+      "remark": null,
+      "sha256": "e29bcf6f47d39c75dcd54a80a17410bd66dcfe046dabbecc4af8a00ac0d74d7b",
+      "size": 1618262,
+      "status": "fetched",
+      "type": "Centralised - 2-Monthly update",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261217171891/anx_171891_en.pdf"
     }
   ],
   "dir": "EMEA-H-C-005454",
   "ema_product_number": "EMEA/H/C/005454",
   "eu_number": "EU/1/21/1594",
   "h_page": {
-    "fetched": "2026-11-01T12:53:43Z",
-    "sha256": "6fefae308134caa1d5f87a5c1372c1b7bd83d21ab6dc7d6126b579e8d9a2b2d5",
-    "size": 35182,
+    "fetched": "2026-12-21T14:03:08Z",
+    "sha256": "1019b3e7f8d9dbaf201c704af603e1dde468d05c547a7b76f2a419163fe8e89a",
+    "size": 36826,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h1594.htm"
   },
   "inn": "amivantamab",
@@ -830,9 +897,9 @@
   "procedure_counts": {
     "carried_by_later_decision": 6,
     "decisions_without_annex_files": 0,
-    "procedures": 17,
-    "with_annex_files": 11,
-    "with_decision": 11
+    "procedures": 18,
+    "with_annex_files": 12,
+    "with_decision": 12
   },
   "procedures": [
     {
@@ -3271,6 +3338,215 @@
         "date": null,
         "number": null
       }
+    },
+    {
+      "closed": "2026-12-18",
+      "decision": {
+        "date": "2026-12-17",
+        "number": "(2026) 9648"
+      },
+      "ema_number": "EMA/VR/0000369231",
+      "files_anx": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "files_dec": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "id": "171891",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - 2-Monthly update",
+      "updated_by": {
+        "date": null,
+        "number": null
+      }
     }
   ],
   "product_information": [
@@ -3364,7 +3640,7 @@
     "inn": "amivantamab",
     "mah": "Janssen-Cilag International NV",
     "name": "Rybrevant",
-    "regenerated": "2026/06/17 10:41:44",
+    "regenerated": "2026/12/21 09:29:52",
     "status": "ACTIVE"
   }
 }

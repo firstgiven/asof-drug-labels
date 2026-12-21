@@ -1778,26 +1778,93 @@
       "text_chars": 4485,
       "type": "Centralised - Yearly update",
       "url": "https://ec.europa.eu/health/documents/community-register/2025/20251110168063/anx_168063_en.pdf"
+    },
+    {
+      "added": "2026-12-21",
+      "annex_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "closed": "2026-12-11",
+      "decision_date": "2026-12-04",
+      "decision_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "decision_number": "(2026) 9136",
+      "ema_number": "EMEA/H/C/001110",
+      "fetched": "2026-12-21T14:02:27Z",
+      "fetched_url": "https://ec.europa.eu/health/documents/community-register/2026/20261204171613/anx_171613_en.pdf",
+      "procedure_id": "171613",
+      "reason": null,
+      "remark": null,
+      "sha256": "3912609780c75b6cf657bad81a36f25e9a4985d64364fb3ab11f095445db8751",
+      "size": 1514016,
+      "status": "fetched",
+      "type": "Centralised - Yearly update",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261204171613/anx_171613_en.pdf"
     }
   ],
   "dir": "EMEA-H-C-001110",
   "ema_product_number": "EMEA/H/C/001110",
   "eu_number": "EU/1/10/612",
   "h_page": {
-    "fetched": "2026-12-07T18:15:23Z",
-    "sha256": "91cf8278788820259ebc5581d9960d226467356025cc1ed877572b6226ceec79",
-    "size": 66524,
+    "fetched": "2026-12-21T14:02:23Z",
+    "sha256": "a1f2fad6ca9a6659bc35fc9573296a1e940015c1271873a67984101a181d39f6",
+    "size": 68197,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h612.htm"
   },
   "inn": "eltrombopag",
   "name": "Revolade",
   "problems": [],
   "procedure_counts": {
-    "carried_by_later_decision": 25,
+    "carried_by_later_decision": 27,
     "decisions_without_annex_files": 1,
-    "procedures": 61,
-    "with_annex_files": 25,
-    "with_decision": 26
+    "procedures": 62,
+    "with_annex_files": 26,
+    "with_decision": 27
   },
   "procedures": [
     {
@@ -7365,8 +7432,8 @@
       "remark": null,
       "type": "Centralised - Variation",
       "updated_by": {
-        "date": null,
-        "number": null
+        "date": "2026-12-04",
+        "number": "(2026) 9136"
       }
     },
     {
@@ -7597,8 +7664,8 @@
       "remark": null,
       "type": "Centralised - Variation",
       "updated_by": {
-        "date": null,
-        "number": null
+        "date": "2026-12-04",
+        "number": "(2026) 9136"
       }
     },
     {
@@ -7619,6 +7686,215 @@
       },
       "remark": null,
       "type": "Centralised - Variation",
+      "updated_by": {
+        "date": null,
+        "number": null
+      }
+    },
+    {
+      "closed": "2026-12-11",
+      "decision": {
+        "date": "2026-12-04",
+        "number": "(2026) 9136"
+      },
+      "ema_number": "EMEA/H/C/001110",
+      "files_anx": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "files_dec": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "id": "171613",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - Yearly update",
       "updated_by": {
         "date": null,
         "number": null
@@ -7735,7 +8011,7 @@
     "inn": "Eltrombopag",
     "mah": "Novartis Europharm Limited",
     "name": "Revolade",
-    "regenerated": "2026/12/07 14:23:14",
+    "regenerated": "2026/12/21 09:29:40",
     "status": "ACTIVE"
   }
 }

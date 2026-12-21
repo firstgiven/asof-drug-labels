@@ -1259,6 +1259,73 @@
       "url": "https://ec.europa.eu/health/documents/community-register/2025/20251001167579/anx_167579_en.pdf"
     },
     {
+      "added": "2026-12-21",
+      "annex_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "closed": "2026-12-10",
+      "decision_date": "2026-12-03",
+      "decision_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "decision_number": "(2026) 9069",
+      "ema_number": "EMEA/H/C/002753",
+      "fetched": "2026-12-21T14:02:50Z",
+      "fetched_url": "https://ec.europa.eu/health/documents/community-register/2026/20261203171609/anx_171609_en.pdf",
+      "procedure_id": "171609",
+      "reason": null,
+      "remark": null,
+      "sha256": "49ffb99144edc826feca26a0b941946b69a295b5c67e5f5fd79358277916c087",
+      "size": 1445582,
+      "status": "fetched",
+      "type": "Centralised - Yearly update",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261203171609/anx_171609_en.pdf"
+    },
+    {
       "added": "2026-12-15",
       "annex_languages": [
         "bg",
@@ -1330,20 +1397,20 @@
   "ema_product_number": "EMEA/H/C/002753",
   "eu_number": "EU/1/13/892",
   "h_page": {
-    "fetched": "2026-12-15T00:22:01Z",
-    "sha256": "a4cd7881d1de0996063df49905a7070339bcd9b6af221481e5889ff0dd89d61f",
-    "size": 54005,
+    "fetched": "2026-12-21T14:02:45Z",
+    "sha256": "db5c1cddea3971bf4fe10af401fb5f3955afc21911afa7b6705b98920484ec36",
+    "size": 55661,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h892.htm"
   },
   "inn": "dolutegravir",
   "name": "Tivicay",
   "problems": [],
   "procedure_counts": {
-    "carried_by_later_decision": 30,
+    "carried_by_later_decision": 31,
     "decisions_without_annex_files": 0,
-    "procedures": 49,
-    "with_annex_files": 18,
-    "with_decision": 18
+    "procedures": 50,
+    "with_annex_files": 19,
+    "with_decision": 19
   },
   "procedures": [
     {
@@ -5608,6 +5675,215 @@
       "remark": null,
       "type": "Centralised - Variation",
       "updated_by": {
+        "date": "2026-12-03",
+        "number": "(2026) 9069"
+      }
+    },
+    {
+      "closed": "2026-12-10",
+      "decision": {
+        "date": "2026-12-03",
+        "number": "(2026) 9069"
+      },
+      "ema_number": "EMEA/H/C/002753",
+      "files_anx": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "files_dec": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "id": "171609",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - Yearly update",
+      "updated_by": {
         "date": null,
         "number": null
       }
@@ -5913,7 +6189,7 @@
     "inn": "dolutegravir",
     "mah": "ViiV Healthcare BV",
     "name": "Tivicay",
-    "regenerated": "2026/12/14 08:48:45",
+    "regenerated": "2026/12/21 09:29:40",
     "status": "ACTIVE"
   }
 }
