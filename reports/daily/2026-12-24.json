@@ -1,0 +1,1453 @@
+{
+  "dailymed_db_published": "Dec 23, 2026 10:19:43PM EST",
+  "date": "2026-12-24",
+  "dry_run": false,
+  "eu": {
+    "appended_count": 3,
+    "batches": [
+      "2026-12-24"
+    ],
+    "capture": {
+      "changed": [
+        "EMEA-H-C-003729",
+        "EMEA-H-C-004214"
+      ],
+      "date": "2026-12-24",
+      "fetch_failed": [],
+      "new": [],
+      "pdf_changed": [
+        "EMEA-H-C-003729",
+        "EMEA-H-C-004214"
+      ],
+      "pi_downloaded": [
+        "EMEA-H-C-003729",
+        "EMEA-H-C-004214"
+      ],
+      "previous": "2026-12-21",
+      "products": 206,
+      "removed": []
+    },
+    "capture_problems": {
+      "EMEA-H-C-006139": {
+        "no-pi-document": "no product-information document in the EPAR documents JSON"
+      }
+    },
+    "commits": 4434,
+    "decisions": [
+      {
+        "added": "2026-12-24",
+        "commit": "27d06a185d57a5898d0ed1aa19ca80db8f132b97",
+        "decision_date": "2026-12-17",
+        "decision_number": "(2026) 9660",
+        "dir": "EMEA-H-C-005406",
+        "inn": "risperidone",
+        "name": "Okedi",
+        "procedure_id": "171454",
+        "skipped": null,
+        "type": "Centralised - Renewal"
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "76f93c51e1ca4835b30211869f6ffe55dc09c70b",
+        "decision_date": "2026-12-21",
+        "decision_number": "(2026) 9714",
+        "dir": "EMEA-H-C-005034",
+        "inn": "leuprolide",
+        "name": "Camcevi",
+        "procedure_id": "171689",
+        "skipped": null,
+        "type": "Centralised - Renewal"
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+        "decision_date": "2026-12-21",
+        "decision_number": "(2026) 9712",
+        "dir": "EMEA-H-C-000778",
+        "inn": "paclitaxel",
+        "name": "Abraxane",
+        "procedure_id": "171877",
+        "skipped": null,
+        "type": "Centralised - Yearly update"
+      }
+    ],
+    "head_after": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+    "head_before": "290a533dc4476728420f5a294015324e04806fd4",
+    "pending": [
+      "EMEA-H-C-003729",
+      "EMEA-H-C-004214"
+    ],
+    "pending_annexes": [],
+    "problems": {},
+    "record_to": "2026-12-21",
+    "watch": []
+  },
+  "manifest": {
+    "eu": {
+      "build_date": "2026-12-24",
+      "commits": 4434,
+      "head": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+      "record_to": "2026-12-21"
+    },
+    "us": {
+      "build_date": "2026-12-24",
+      "commits": 47868,
+      "head": "844f37bfa4f0b0f128db24acc5c7a411282077ab",
+      "record_to": "2026-12-23"
+    }
+  },
+  "readme": "written",
+  "run": {
+    "batch": {
+      "eu": "2026-12-24",
+      "us": "2026-12-24"
+    },
+    "budget": 2000,
+    "date": "2026-12-24",
+    "eu_crosswalk": {
+      "crosswalk": {
+        "changed": [
+          "leuprolide.json",
+          "paclitaxel.json",
+          "risperidone.json"
+        ],
+        "problems": []
+      },
+      "products_synced": [
+        "EMEA-H-C-000778",
+        "EMEA-H-C-005034",
+        "EMEA-H-C-005406"
+      ]
+    },
+    "mode": "network",
+    "requests": {
+      "dailymed.nlm.nih.gov": 143,
+      "ec.europa.eu": 209,
+      "www.ema.europa.eu": 4
+    },
+    "requests_total": 356,
+    "seconds": 219.4,
+    "started": "2026-12-24T13:12:04Z",
+    "transient_retries": {
+      "count": 0,
+      "statuses": {}
+    }
+  },
+  "summary": "Daily update 2026-12-24: 62 US versions, 3 EU decisions appended; US record to 2026-12-23, EU record to 2026-12-21",
+  "sweep": false,
+  "tags": {
+    "eu": {
+      "commit": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+      "object": "c241352ec3c9eef01bf586859ab2f1e9ec832891",
+      "tag": "daily/2026-12-24"
+    },
+    "us": {
+      "commit": "844f37bfa4f0b0f128db24acc5c7a411282077ab",
+      "object": "cb5cbbf73b7e45e5c8f070eba9d71df9d11864a9",
+      "tag": "daily/2026-12-24"
+    }
+  },
+  "us": {
+    "appended": [
+      {
+        "added": "2026-12-24",
+        "commit": "3b720b2c12f91483d2c31cae8ea1e2b0367624ed",
+        "inn": "tiotropium",
+        "published_date": "2026-12-21",
+        "setid": "01e15aee-40e0-23f3-537f-c96dd63e2cb1",
+        "title": "STIOLTO RESPIMAT (TIOTROPIUM BROMIDE AND OLODATEROL) SPRAY, METERED [BOEHRINGER INGELHEIM PHARMACEUTICALS, INC.]",
+        "version": 17
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "61b6bc0ff3038368047d96e60654122d2d15611e",
+        "inn": "simvastatin",
+        "published_date": "2026-12-21",
+        "setid": "0376351b-f1a0-43e5-a0b4-533072c49f39",
+        "title": "SIMVASTATIN TABLET, FILM COATED [NORTHSTAR RX LLC]",
+        "version": 25
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "ccc4f9db0a97d285263144d4b976c0acf6208f99",
+        "inn": "cyclophosphamide",
+        "published_date": "2026-12-21",
+        "setid": "0afd2cc7-09e6-481a-afea-9d2e3742da46",
+        "title": "CYCLOPHOSPHAMIDE INJECTION, SOLUTION [BLUEPOINT LABORATORIES]",
+        "version": 8
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "0332195ba11d059520e399303c3f9f80e37b886e",
+        "inn": "lidocaine",
+        "published_date": "2026-12-21",
+        "setid": "0bef12dd-6cea-d12b-e063-6394a90a002e",
+        "title": "LIDOCAINE PATCH [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+        "version": 8
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "abdb251391dcfbff9771ff44d92c5a05d14593cf",
+        "inn": "fluorescein",
+        "published_date": "2026-12-21",
+        "setid": "1797c5ef-66c4-4cf8-b62d-b484242be2ee",
+        "title": "FLUORESCEIN SODIUM AND BENOXINATE HYDROCHLORIDE SOLUTION/ DROPS [BAUSCH & LOMB INCORPORATED]",
+        "version": 5
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "8be8947f9c7553ea22350b9b1e64a41d9e64038c",
+        "inn": "sildenafil",
+        "published_date": "2026-12-21",
+        "setid": "1bc081f2-399d-43fa-9e0f-9f8df0118e99",
+        "title": "SILDENAFIL TABLET, FILM COATED [TORRENT PHARMACEUTICALS LIMITED]",
+        "version": 21
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "feaadff7994270f0ec667f6378956cf11a57a999",
+        "inn": "latanoprost",
+        "published_date": "2026-12-21",
+        "setid": "1fba56a6-c8dc-4f34-b05d-efdea75d2fea",
+        "title": "LATANOPROST SOLUTION [SANDOZ INC]",
+        "version": 10
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "6785630147a462cb909ed3d2ce0d9773f57df660",
+        "inn": "diazepam",
+        "published_date": "2026-12-21",
+        "setid": "260e2041-2bb3-482f-850e-b5d47a7bdbe6",
+        "title": "VALIUM (DIAZEPAM) TABLET [WAYLIS THERAPEUTICS LLC]",
+        "version": 13
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "4588655a1a46d9e31bc0c14d04f48d9b9f6a6c71",
+        "inn": "tocilizumab",
+        "published_date": "2026-12-21",
+        "setid": "2e5365ff-cb2a-4b16-b2c7-e35c6bf2de13",
+        "title": "ACTEMRA (TOCILIZUMAB) INJECTION, SOLUTION, CONCENTRATE ACTEMRA (TOCILIZUMAB) INJECTION, SOLUTION ACTEMRA ACTPEN (TOCILIZUMAB) INJECTION, SOLUTION [GENENTECH, INC.]",
+        "version": 56
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "395c20980c2c65820f55d8b2ec902b642640ff3e",
+        "inn": "deferasirox",
+        "published_date": "2026-12-21",
+        "setid": "3495a70c-870c-4968-940e-8baea152cf85",
+        "title": "EXJADE (DEFERASIROX) TABLET, FOR SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "version": 50
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "4671272429c380db5cb69991057d6e4bddafc6f7",
+        "inn": "aprepitant",
+        "published_date": "2026-12-21",
+        "setid": "377c3ecb-fdec-dde4-e063-6294a90a29bd",
+        "title": "APREPITANT CAPSULE APREPITANT (APREPITANT) KIT [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+        "version": 4
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "7a295a61fcfe51cba69d86a56cf2454ef4aa6745",
+        "inn": "sumatriptan",
+        "published_date": "2026-12-21",
+        "setid": "3eb49807-fa9d-4a0d-9a3c-76de5b23b01b",
+        "title": "ZEMBRACE SYMTOUCH (SUMATRIPTAN SUCCINATE) SOLUTION [TONIX MEDICINES, INC.]",
+        "version": 5
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "152a8602cd55ea9f6566de1bdf2a6350fc00a10b",
+        "inn": "tirzepatide",
+        "published_date": "2026-12-21",
+        "setid": "487cd7e7-434c-4925-99fa-aa80b1cc776b",
+        "title": "ZEPBOUND (TIRZEPATIDE) INJECTION, SOLUTION ZEPBOUND (TIRZEPATIDE) INJECTION, SOLUTION ZEPBOUND KWIKPEN (TIRZEPATIDE) INJECTION, SOLUTION [ELI LILLY AND COMPANY]",
+        "version": 44
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "5e73ba3d6256cc7a6b70b96e51a33c8e949a0ef7",
+        "inn": "levothyroxine",
+        "published_date": "2026-12-21",
+        "setid": "5d378add-f13d-40f2-99dc-0f2340ab44b7",
+        "title": "TIROSINT SOL (LEVOTHYROXINE SODIUM) SOLUTION [IBSA PHARMA INC.]",
+        "version": 20
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "0aa276eb96850acc0578b61ab9b77b909ca0a60f",
+        "inn": "bictegravir",
+        "published_date": "2026-12-21",
+        "setid": "664cb8f0-1f65-441b-b0d9-ba3d798be309",
+        "title": "BIKTARVY (BICTEGRAVIR SODIUM, EMTRICITABINE, AND TENOFOVIR ALAFENAMIDE FUMARATE) TABLET [GILEAD SCIENCES, INC.]",
+        "version": 28
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "bb352fa3e9ada300eba675b0916ced24154ca94b",
+        "inn": "estradiol",
+        "published_date": "2026-12-21",
+        "setid": "6c5c47ab-28ee-11e1-bfc2-0800200c9a66",
+        "title": "MINIVELLE (ESTRADIOL) FILM, EXTENDED RELEASE [NOVEN THERAPEUTICS, LLC]",
+        "version": 23
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "f51d1c1804800c31f9dad50722eb240551e74bd9",
+        "inn": "human-immunoglobulin-g",
+        "published_date": "2026-12-21",
+        "setid": "6f1933e0-240f-48f4-b246-8a30e63a4160",
+        "title": "QIVIGY KTHM (HUMAN IMMUNOGLOBULIN G) INJECTION, SOLUTION [KEDRION S.P.A.]",
+        "version": 7
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "cae88e9eb87e78ef3e2dced44f263830af9cd7cb",
+        "inn": "cyclosporine",
+        "published_date": "2026-12-21",
+        "setid": "7224d810-bb96-4682-a942-3355e6e8061a",
+        "title": "RESTASIS MULTIDOSE (CYCLOSPORINE) EMULSION [ALLERGAN, INC.]",
+        "version": 16
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "42afd575572cf3c513f62e91d68335445f0c84f3",
+        "inn": "bromocriptine",
+        "published_date": "2026-12-21",
+        "setid": "72d8eefe-c066-41b6-8922-9586f1cf47a1",
+        "title": "BROMOCRIPTINE MESYLATE CAPSULE [MYLAN PHARMACEUTICALS INC.]",
+        "version": 13
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "2181238296a975a6766bb8714ceb07e64fc8060f",
+        "inn": "eltrombopag",
+        "published_date": "2026-12-21",
+        "setid": "7714a0ed-34bb-46e6-a0a5-b363908b22c2",
+        "title": "PROMACTA (ELTROMBOPAG OLAMINE) TABLET, FILM COATED PROMACTA (ELTROMBOPAG OLAMINE) POWDER, FOR SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "version": 32
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "1b0a1ae29129d622d5f8fb507aa5338641c6d768",
+        "inn": "nitisinone",
+        "published_date": "2026-12-21",
+        "setid": "7cf67e24-d46b-4376-bbd0-0b973c406d0d",
+        "title": "HARLIKU (NITISINONE) TABLET [CYCLE PHARMACEUTICALS LTD.]",
+        "version": 2
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "d6d91fbca6c62d956f1bf44dc2bf183c912b4ced",
+        "inn": "quetiapine",
+        "published_date": "2026-12-21",
+        "setid": "8ae62aaf-f8c5-417f-baac-0098369ca322",
+        "title": "SEROQUEL (QUETIAPINE) TABLET, FILM COATED [H2-PHARMA, LLC]",
+        "version": 54
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "9529112156ea493b97e4156a9d58f7e4912e1906",
+        "inn": "dantrolene",
+        "published_date": "2026-12-21",
+        "setid": "8f7b3ac0-604d-4c78-b545-5e0f8ea3d698",
+        "title": "RYANODEX DANTROLENE SODIUM (DANTROLENE SODIUM) INJECTION, SUSPENSION [EAGLE PHARMACEUTICALS, INC.]",
+        "version": 11
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "cf5bf5b369d057754af35e0db0782f81b3217122",
+        "inn": "betamethasone",
+        "published_date": "2026-12-21",
+        "setid": "9571a031-179d-7dfb-e053-2995a90aa016",
+        "title": "BETAMETHASONE DIPROPIONATE CREAM [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+        "version": 11
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "51b5e5f28d584458ed01edf1e72d3637002e33b4",
+        "inn": "vancomycin",
+        "published_date": "2026-12-21",
+        "setid": "99e523d8-9bde-43cb-8434-497015e5dcbd",
+        "title": "VANCOMYCIN HYDROCHLORIDE INJECTION, SOLUTION [BAXTER HEALTHCARE CORPORATION]",
+        "version": 28
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "11b57ec679e411e9c4f5d591999da343487ef8e3",
+        "inn": "ocrelizumab",
+        "published_date": "2026-12-21",
+        "setid": "9da42362-3bb5-4b83-b4bb-b59fd4e55f0d",
+        "title": "OCREVUS (OCRELIZUMAB) INJECTION [GENENTECH, INC.]",
+        "version": 25
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "f1ed98b8a457852dd297b58df59d5c9b0b7d2693",
+        "inn": "sildenafil",
+        "published_date": "2026-12-21",
+        "setid": "a17a970e-25a2-4807-9644-74e6d2bd2383",
+        "title": "SILDENAFIL (SILDENAFIL CITRATE) FILM [YARAL PHARMA INC.]",
+        "version": 4
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "764393ee10f648ddf8bb490a8eeab44d0b30d4bb",
+        "inn": "quetiapine",
+        "published_date": "2026-12-21",
+        "setid": "ab959a35-d0ba-4f18-8f2e-6619d88b16e3",
+        "title": "SEROQUEL XR (QUETIAPINE) TABLET, EXTENDED RELEASE [H2-PHARMA, LLC]",
+        "version": 51
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "233142d9838c53a37cedd9926df643e5fbd96e52",
+        "inn": "rituximab",
+        "published_date": "2026-12-21",
+        "setid": "b172773b-3905-4a1c-ad95-bab4b6126563",
+        "title": "RITUXAN (RITUXIMAB) INJECTION, SOLUTION [GENENTECH, INC.]",
+        "version": 37
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "82e1984f5f1a6257dcd96fe80ebe1370ef569cf2",
+        "inn": "hyaluronidase-human-recombinant",
+        "published_date": "2026-12-21",
+        "setid": "b216af61-99d0-42a3-afc2-b5bf86df1ec0",
+        "title": "OCREVUS ZUNOVO (OCRELIZUMAB AND HYALURONIDASE) INJECTION, SOLUTION [GENENTECH, INC.]",
+        "version": 14
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "6c246e8d3c6ffbe1b4a200e259650ee5c24fe3ce",
+        "inn": "voriconazole",
+        "published_date": "2026-12-21",
+        "setid": "b8de04a0-238d-4e0b-b0d9-7f7878b149d4",
+        "title": "VORICONAZOLE POWDER, FOR SUSPENSION [MYLAN PHARMACEUTICALS INC.]",
+        "version": 63
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "9b9d07b8cb2fdbf5b33f19c5e82b16e9ab485d90",
+        "inn": "estradiol",
+        "published_date": "2026-12-21",
+        "setid": "bf185599-2138-4083-9c52-2b95dce09ae0",
+        "title": "ESTRADIOL FILM, EXTENDED RELEASE [NOVEN THERAPEUTICS, LLC]",
+        "version": 9
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "b40eaf4c6ee11928937c8676338d88d58106fe85",
+        "inn": "pioglitazone",
+        "published_date": "2026-12-21",
+        "setid": "d2ddc491-88a9-4063-9150-443b4fa4330c",
+        "title": "ACTOS (PIOGLITAZONE) TABLET [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+        "version": 21
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "ee0f57433359c5969088416db0b9fe53684a90fd",
+        "inn": "voriconazole",
+        "published_date": "2026-12-21",
+        "setid": "dac26bcd-7a59-401f-9f66-a0649767cece",
+        "title": "VFEND (VORICONAZOLE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ROERIG]",
+        "version": 31
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "9f8b35dd5773e2098d3cba54ebfc5a3fd69068ab",
+        "inn": "minocycline",
+        "published_date": "2026-12-21",
+        "setid": "e415c323-8219-464b-9e3e-72c5a796cdaa",
+        "title": "MINOCIN (MINOCYCLINE HYDROCHLORIDE) INJECTION [MELINTA THERAPEUTICS, LLC]",
+        "version": 13
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "369e1a641e505ec69f9822bbb5ac5cd7ff326b91",
+        "inn": "ustekinumab",
+        "published_date": "2026-12-21",
+        "setid": "e8a14922-7902-4d9f-8ba5-d91dccffed29",
+        "title": "PYZCHIVA (USTEKINUMAB-TTWE) INJECTION, SOLUTION [SANDOZ INC]",
+        "version": 19
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "1286fd829112169c170b19eee02bba841b06a69a",
+        "inn": "pioglitazone",
+        "published_date": "2026-12-21",
+        "setid": "f8b0c917-3fdd-4a28-a47d-6225b8195458",
+        "title": "DUETACT (PIOGLITAZONE AND GLIMEPIRIDE) TABLET [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+        "version": 24
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "e3feeea33b35a7361ae34ef1cccf90d9475afcff",
+        "inn": "moxifloxacin",
+        "published_date": "2026-12-21",
+        "setid": "f9dff08a-edb2-86de-e053-6394a90a1043",
+        "title": "MOXIFLOXACIN SOLUTION/ DROPS [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+        "version": 4
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "e19cb54ef3aab5705dfde00cda1f2590445c1560",
+        "inn": "deferasirox",
+        "published_date": "2026-12-21",
+        "setid": "fee89140-fff1-4443-9f42-24ac004fcda1",
+        "title": "JADENU (DEFERASIROX) TABLET, FILM COATED JADENU (DEFERASIROX) GRANULE [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "version": 27
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "f7135944d9a0085969141b152cecb57c1c765b7d",
+        "inn": "denosumab",
+        "published_date": "2026-12-22",
+        "setid": "29140df2-24a3-4a6f-a8e3-065521448d61",
+        "title": "BONCRESA (DENOSUMAB-MOBZ) INJECTION, SOLUTION [AMNEAL PHARMACEUTICALS LLC]",
+        "version": 7
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "d879b5f5189b63d1dd15e06e8c7703556a0fb50b",
+        "inn": "omeprazole",
+        "published_date": "2026-12-22",
+        "setid": "4b1a6f05-ae3e-4f29-bc2d-8e9f51e5fe3e",
+        "title": "OMEPRAZOLE CAPSULE, DELAYED RELEASE [CHARTWELL RX, LLC]",
+        "version": 2
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "a35dd03961889118b02eaa89acf429f6714ec285",
+        "inn": "doxazosin",
+        "published_date": "2026-12-22",
+        "setid": "4fa5c2f7-cda9-56cd-622f-b3d05dc7c94b",
+        "title": "DOXAZOSIN TABLET [APOTEX CORP.]",
+        "version": 17
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "3a39309357023a06add29c7a23cf85260cc64bcd",
+        "inn": "dorzolamide",
+        "published_date": "2026-12-22",
+        "setid": "535fc801-8c3f-4974-a120-3eff1d5a5062",
+        "title": "COSOPT PF (DORZOLAMIDE HYDROCHLORIDE AND TIMOLOL MALEATE) SOLUTION/ DROPS [THEA PHARMA INC.]",
+        "version": 6
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "e7b9713204cd513313c814b782d37db0a0616430",
+        "inn": "tenofovir-alafenamide",
+        "published_date": "2026-12-22",
+        "setid": "72e6b33c-0351-4070-9172-eeaa186c01d2",
+        "title": "VEMLIDY (TENOFOVIR ALAFENAMIDE) TABLET [GILEAD SCIENCES, INC.]",
+        "version": 19
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "1cb9c429fe7506b1becdc002a4f1e7e6f7809ebe",
+        "inn": "phenylephrine",
+        "published_date": "2026-12-22",
+        "setid": "a4d3fe20-f063-11e0-ac29-0002a5d5c51b",
+        "title": "PHENYLEPHRINE HYDROCHLORIDE SOLUTION/ DROPS [PARAGON BIOTECK, INC.]",
+        "version": 15
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "3da3934ee4ac560c439c0c483e69f18b5350b7d6",
+        "inn": "atovaquone",
+        "published_date": "2026-12-22",
+        "setid": "bff4f4fc-6307-f414-e053-2a95a90ac0de",
+        "title": "ATOVAQUONE SUSPENSION [BIONPHARMA INC.]",
+        "version": 6
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "55e504aea74dc6a251f8ceb6a46a478e02ebb0b4",
+        "inn": "pyridostigmine",
+        "published_date": "2026-12-22",
+        "setid": "e756717f-941b-42f2-ba3b-03798c005ae7",
+        "title": "PYRIDOSTIGMINE BROMIDE TABLET [METHOD PHARMACEUTICALS, LLC]",
+        "version": 10
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "956685fc5e1af64162c95364045511f94d9371ed",
+        "inn": "denosumab",
+        "published_date": "2026-12-22",
+        "setid": "f040a245-1be4-4962-a8b7-a13ee7fac707",
+        "title": "OZILTUS (DENOSUMAB-MOBZ) INJECTION, SOLUTION [AMNEAL PHARMACEUTICALS LLC]",
+        "version": 6
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "09d1399f38f492c9b597760287149e37516c1af9",
+        "inn": "carvedilol",
+        "published_date": "2026-12-23",
+        "setid": "07c619c6-4a0c-445e-94fa-664a54f68a39",
+        "title": "COREG (CARVEDILOL) TABLET, FILM COATED [WAYLIS THERAPEUTICS LLC]",
+        "version": 4
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "daa6f6db85f393cb4b39c6bef2d93bfb7e90b114",
+        "inn": "clomipramine",
+        "published_date": "2026-12-23",
+        "setid": "0bbee292-0fba-4606-9c8e-4723742682c0",
+        "title": "CLOMIPRAMINE HYDROCHLORIDE (CLOMIPRAMINE HYDROCHLORIDE) CAPSULE [MICRO LABS LIMITED]",
+        "version": 8
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "e4d1067166c68da5c9cd13c1aa9ce7f993f484d0",
+        "inn": "testosterone",
+        "published_date": "2026-12-23",
+        "setid": "0d84e5a6-11e9-4940-8991-21c611c4c32f",
+        "title": "TESTOSTERONE GEL [PRASCO LABORATORIES]",
+        "version": 5
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "d5dfead2b6e0e9cdbc7b9716c342b131f8fb1265",
+        "inn": "dronabinol",
+        "published_date": "2026-12-23",
+        "setid": "495aabae-3597-49dc-a5af-e328bcd937b7",
+        "title": "DRONABINOL SOLUTION [WELLHOUSE PHARMA, LLC]",
+        "version": 2
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "82089971c8220f0c43c404d64f9661f005c80d2a",
+        "inn": "voriconazole",
+        "published_date": "2026-12-23",
+        "setid": "4cbac6ad-0faa-4181-a830-27a9f1536b7a",
+        "title": "VORICONAZOLE TABLET, FILM COATED [GLENMARK PHARMACEUTICALS INC., USA]",
+        "version": 18
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "8f40364391ef4af0e16c2c16ae4632162740fb7a",
+        "inn": "nitroglycerin",
+        "published_date": "2026-12-23",
+        "setid": "603aa9ed-54c4-4a35-ade4-690fa44850e4",
+        "title": "RECTIV (NITROGLYCERIN) OINTMENT [ALLERGAN, INC.]",
+        "version": 18
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "b5e2adf053215ee27347e56eaafca5e57ecb4e23",
+        "inn": "alpelisib",
+        "published_date": "2026-12-23",
+        "setid": "638069a4-aee0-46c9-9e21-54ad449c163c",
+        "title": "VIJOICE (ALPELISIB) TABLET VIJOICE (ALPELISIB) KIT VIJOICE (ALPELISIB) GRANULE [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "version": 12
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "5344ea86cec0bb66072fad4a1ecdc7b0ea4e2481",
+        "inn": "testosterone",
+        "published_date": "2026-12-23",
+        "setid": "68b2375d-0365-4797-bc3d-63531c9f42fd",
+        "title": "TESTOSTERONE GEL [PRASCO LABORATORIES]",
+        "version": 4
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "38d17477e2ba4fdfd88a72793664a9617836272f",
+        "inn": "umeclidinium",
+        "published_date": "2026-12-23",
+        "setid": "6de414b1-f707-4b98-9e4b-742032ec90af",
+        "title": "UMECLIDINIUM AND VILANTEROL ELLIPTA (UMECLIDINIUM BROMIDE AND VILANTEROL TRIFENATATE) POWDER [PRASCO LABORATORIES]",
+        "version": 4
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "26e977eb041f214d7bf447bb7aeb1fba3c183a96",
+        "inn": "topiramate",
+        "published_date": "2026-12-23",
+        "setid": "6ee00e82-799d-445e-b658-a9712c49a28e",
+        "title": "TOPIRAMATE TABLET, FILM COATED [UNICHEM PHARMACEUTICALS (USA), INC.]",
+        "version": 21
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "7c54c4d64fa07d2ac8210d39f16e54d29913742e",
+        "inn": "estrogens-conjugated",
+        "published_date": "2026-12-23",
+        "setid": "96609623-528e-4aba-cabe-7254aed816d5",
+        "title": "PREMARIN VAGINAL (CONJUGATED ESTROGENS) CREAM [WYETH PHARMACEUTICALS LLC, A SUBSIDIARY OF PFIZER INC.]",
+        "version": 35
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "3359aa1b9e0b2812e8f48c83022c9a76c1ed1f49",
+        "inn": "caffeine",
+        "published_date": "2026-12-23",
+        "setid": "b4fb7c77-1e82-48b7-83c5-dd04ec7c5c4e",
+        "title": "CAFFEINE CITRATE SOLUTION [FRESENIUS KABI USA, LLC]",
+        "version": 6
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "6e598dfc87db16a5fd627e13e6a1be92d38d80b5",
+        "inn": "bumetanide",
+        "published_date": "2026-12-23",
+        "setid": "d6f752c5-d2bd-4f77-9611-ca2110066d1f",
+        "title": "ENBUMYST (BUMETANIDE) SPRAY [ESPERION THERAPEUTICS, INC.]",
+        "version": 6
+      },
+      {
+        "added": "2026-12-24",
+        "commit": "844f37bfa4f0b0f128db24acc5c7a411282077ab",
+        "inn": "calcipotriene",
+        "published_date": "2026-12-23",
+        "setid": "fe7cd92a-f066-4c4a-80c8-e3f929ad4181",
+        "title": "CALCIPOTRIENE OINTMENT [PRASCO LABORATORIES]",
+        "version": 11
+      }
+    ],
+    "appended_count": 62,
+    "batches": [
+      "2026-12-24"
+    ],
+    "candidates": [
+      {
+        "action": "fetch",
+        "inn": "tiotropium",
+        "pinned_max": 16,
+        "published_date": "2026-12-21",
+        "setid": "01e15aee-40e0-23f3-537f-c96dd63e2cb1",
+        "title": "STIOLTO RESPIMAT (TIOTROPIUM BROMIDE AND OLODATEROL) SPRAY, METERED [BOEHRINGER INGELHEIM PHARMACEUTICALS, INC.]",
+        "version": 17
+      },
+      {
+        "action": "fetch",
+        "inn": "simvastatin",
+        "pinned_max": 24,
+        "published_date": "2026-12-21",
+        "setid": "0376351b-f1a0-43e5-a0b4-533072c49f39",
+        "title": "SIMVASTATIN TABLET, FILM COATED [NORTHSTAR RX LLC]",
+        "version": 25
+      },
+      {
+        "action": "pinned",
+        "inn": "emtricitabine",
+        "pinned_max": 15,
+        "published_date": "2026-12-18",
+        "setid": "06f66e98-e6ee-4538-9506-6c1282cc14c1",
+        "title": "DESCOVY (EMTRICITABINE AND TENOFOVIR ALAFENAMIDE) TABLET [GILEAD SCIENCES, INC.]",
+        "version": 15
+      },
+      {
+        "action": "pinned",
+        "inn": "bictegravir",
+        "pinned_max": 2,
+        "published_date": "2026-12-18",
+        "setid": "072a3c7e-33fb-4a87-ba21-3d8dad3f5c48",
+        "title": "BIXLENVO (BICTEGRAVIR/LENACAPAVIR) TABLET, FILM COATED [GILEAD SCIENCES, INC.]",
+        "version": 2
+      },
+      {
+        "action": "fetch",
+        "inn": "carvedilol",
+        "pinned_max": 3,
+        "published_date": "2026-12-23",
+        "setid": "07c619c6-4a0c-445e-94fa-664a54f68a39",
+        "title": "COREG (CARVEDILOL) TABLET, FILM COATED [WAYLIS THERAPEUTICS LLC]",
+        "version": 4
+      },
+      {
+        "action": "pinned",
+        "inn": "rufinamide",
+        "pinned_max": 46,
+        "published_date": "2026-12-18",
+        "setid": "0a3fa925-1abd-458a-bd57-4ae780a1ef2d",
+        "title": "BANZEL (RUFINAMIDE) TABLET, FILM COATED BANZEL (RUFINAMIDE) SUSPENSION [EISAI INC.]",
+        "version": 46
+      },
+      {
+        "action": "fetch",
+        "inn": "cyclophosphamide",
+        "pinned_max": 7,
+        "published_date": "2026-12-21",
+        "setid": "0afd2cc7-09e6-481a-afea-9d2e3742da46",
+        "title": "CYCLOPHOSPHAMIDE INJECTION, SOLUTION [BLUEPOINT LABORATORIES]",
+        "version": 8
+      },
+      {
+        "action": "fetch",
+        "inn": "clomipramine",
+        "pinned_max": 7,
+        "published_date": "2026-12-23",
+        "setid": "0bbee292-0fba-4606-9c8e-4723742682c0",
+        "title": "CLOMIPRAMINE HYDROCHLORIDE (CLOMIPRAMINE HYDROCHLORIDE) CAPSULE [MICRO LABS LIMITED]",
+        "version": 8
+      },
+      {
+        "action": "fetch",
+        "inn": "lidocaine",
+        "pinned_max": 7,
+        "published_date": "2026-12-21",
+        "setid": "0bef12dd-6cea-d12b-e063-6394a90a002e",
+        "title": "LIDOCAINE PATCH [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+        "version": 8
+      },
+      {
+        "action": "fetch",
+        "inn": "testosterone",
+        "pinned_max": 4,
+        "published_date": "2026-12-23",
+        "setid": "0d84e5a6-11e9-4940-8991-21c611c4c32f",
+        "title": "TESTOSTERONE GEL [PRASCO LABORATORIES]",
+        "version": 5
+      },
+      {
+        "action": "pinned",
+        "inn": "paroxetine",
+        "pinned_max": 7,
+        "published_date": "2026-12-18",
+        "setid": "118320de-0632-4139-8b13-7428b41da0ac",
+        "title": "PAROXETINE (PAROXETINE HYDROCHLORIDE) TABLET, FILM COATED [NORTHSTAR RX LLC]",
+        "version": 7
+      },
+      {
+        "action": "pinned",
+        "inn": "bortezomib",
+        "pinned_max": 37,
+        "published_date": "2026-12-18",
+        "setid": "1521d321-e724-4ffc-adad-34bf4f44fac7",
+        "title": "VELCADE (BORTEZOMIB) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+        "version": 37
+      },
+      {
+        "action": "fetch",
+        "inn": "fluorescein",
+        "pinned_max": 4,
+        "published_date": "2026-12-21",
+        "setid": "1797c5ef-66c4-4cf8-b62d-b484242be2ee",
+        "title": "FLUORESCEIN SODIUM AND BENOXINATE HYDROCHLORIDE SOLUTION/ DROPS [BAUSCH & LOMB INCORPORATED]",
+        "version": 5
+      },
+      {
+        "action": "fetch",
+        "inn": "sildenafil",
+        "pinned_max": 20,
+        "published_date": "2026-12-21",
+        "setid": "1bc081f2-399d-43fa-9e0f-9f8df0118e99",
+        "title": "SILDENAFIL TABLET, FILM COATED [TORRENT PHARMACEUTICALS LIMITED]",
+        "version": 21
+      },
+      {
+        "action": "fetch",
+        "inn": "latanoprost",
+        "pinned_max": 9,
+        "published_date": "2026-12-21",
+        "setid": "1fba56a6-c8dc-4f34-b05d-efdea75d2fea",
+        "title": "LATANOPROST SOLUTION [SANDOZ INC]",
+        "version": 10
+      },
+      {
+        "action": "fetch",
+        "inn": "diazepam",
+        "pinned_max": 12,
+        "published_date": "2026-12-21",
+        "setid": "260e2041-2bb3-482f-850e-b5d47a7bdbe6",
+        "title": "VALIUM (DIAZEPAM) TABLET [WAYLIS THERAPEUTICS LLC]",
+        "version": 13
+      },
+      {
+        "action": "fetch",
+        "inn": "denosumab",
+        "pinned_max": 6,
+        "published_date": "2026-12-22",
+        "setid": "29140df2-24a3-4a6f-a8e3-065521448d61",
+        "title": "BONCRESA (DENOSUMAB-MOBZ) INJECTION, SOLUTION [AMNEAL PHARMACEUTICALS LLC]",
+        "version": 7
+      },
+      {
+        "action": "pinned",
+        "inn": "oxaliplatin",
+        "pinned_max": 9,
+        "published_date": "2026-12-18",
+        "setid": "29a5d098-bfa7-4a65-bb4f-5daa1fef1c2f",
+        "title": "OXALIPLATIN INJECTION, SOLUTION [SAGENT PHARMACEUTICALS]",
+        "version": 9
+      },
+      {
+        "action": "fetch",
+        "inn": "tocilizumab",
+        "pinned_max": 53,
+        "published_date": "2026-12-21",
+        "setid": "2e5365ff-cb2a-4b16-b2c7-e35c6bf2de13",
+        "title": "ACTEMRA (TOCILIZUMAB) INJECTION, SOLUTION, CONCENTRATE ACTEMRA (TOCILIZUMAB) INJECTION, SOLUTION ACTEMRA ACTPEN (TOCILIZUMAB) INJECTION, SOLUTION [GENENTECH, INC.]",
+        "version": 56
+      },
+      {
+        "action": "fetch",
+        "inn": "deferasirox",
+        "pinned_max": 49,
+        "published_date": "2026-12-21",
+        "setid": "3495a70c-870c-4968-940e-8baea152cf85",
+        "title": "EXJADE (DEFERASIROX) TABLET, FOR SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "version": 50
+      },
+      {
+        "action": "fetch",
+        "inn": "aprepitant",
+        "pinned_max": 3,
+        "published_date": "2026-12-21",
+        "setid": "377c3ecb-fdec-dde4-e063-6294a90a29bd",
+        "title": "APREPITANT CAPSULE APREPITANT (APREPITANT) KIT [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+        "version": 4
+      },
+      {
+        "action": "fetch",
+        "inn": "sumatriptan",
+        "pinned_max": 3,
+        "published_date": "2026-12-21",
+        "setid": "3eb49807-fa9d-4a0d-9a3c-76de5b23b01b",
+        "title": "ZEMBRACE SYMTOUCH (SUMATRIPTAN SUCCINATE) SOLUTION [TONIX MEDICINES, INC.]",
+        "version": 5
+      },
+      {
+        "action": "fetch",
+        "inn": "tirzepatide",
+        "pinned_max": 43,
+        "published_date": "2026-12-21",
+        "setid": "487cd7e7-434c-4925-99fa-aa80b1cc776b",
+        "title": "ZEPBOUND (TIRZEPATIDE) INJECTION, SOLUTION ZEPBOUND (TIRZEPATIDE) INJECTION, SOLUTION ZEPBOUND KWIKPEN (TIRZEPATIDE) INJECTION, SOLUTION [ELI LILLY AND COMPANY]",
+        "version": 44
+      },
+      {
+        "action": "fetch",
+        "inn": "dronabinol",
+        "pinned_max": 1,
+        "published_date": "2026-12-23",
+        "setid": "495aabae-3597-49dc-a5af-e328bcd937b7",
+        "title": "DRONABINOL SOLUTION [WELLHOUSE PHARMA, LLC]",
+        "version": 2
+      },
+      {
+        "action": "fetch",
+        "inn": "omeprazole",
+        "pinned_max": 1,
+        "published_date": "2026-12-22",
+        "setid": "4b1a6f05-ae3e-4f29-bc2d-8e9f51e5fe3e",
+        "title": "OMEPRAZOLE CAPSULE, DELAYED RELEASE [CHARTWELL RX, LLC]",
+        "version": 2
+      },
+      {
+        "action": "pinned",
+        "inn": "ondansetron",
+        "pinned_max": 5,
+        "published_date": "2026-12-18",
+        "setid": "4c74336c-11ec-420a-80e1-d8e4a8f1c46d",
+        "title": "ONDANSETRON TABLET, ORALLY DISINTEGRATING [CHARTWELL RX, LLC]",
+        "version": 5
+      },
+      {
+        "action": "fetch",
+        "inn": "voriconazole",
+        "pinned_max": 17,
+        "published_date": "2026-12-23",
+        "setid": "4cbac6ad-0faa-4181-a830-27a9f1536b7a",
+        "title": "VORICONAZOLE TABLET, FILM COATED [GLENMARK PHARMACEUTICALS INC., USA]",
+        "version": 18
+      },
+      {
+        "action": "fetch",
+        "inn": "doxazosin",
+        "pinned_max": 16,
+        "published_date": "2026-12-22",
+        "setid": "4fa5c2f7-cda9-56cd-622f-b3d05dc7c94b",
+        "title": "DOXAZOSIN TABLET [APOTEX CORP.]",
+        "version": 17
+      },
+      {
+        "action": "fetch",
+        "inn": "dorzolamide",
+        "pinned_max": 5,
+        "published_date": "2026-12-22",
+        "setid": "535fc801-8c3f-4974-a120-3eff1d5a5062",
+        "title": "COSOPT PF (DORZOLAMIDE HYDROCHLORIDE AND TIMOLOL MALEATE) SOLUTION/ DROPS [THEA PHARMA INC.]",
+        "version": 6
+      },
+      {
+        "action": "pinned",
+        "inn": "febuxostat",
+        "pinned_max": 18,
+        "published_date": "2026-12-18",
+        "setid": "54de10ef-fe5f-4930-b91d-6bbb04c664bd",
+        "title": "ULORIC (FEBUXOSTAT) TABLET [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+        "version": 18
+      },
+      {
+        "action": "fetch",
+        "inn": "levothyroxine",
+        "pinned_max": 19,
+        "published_date": "2026-12-21",
+        "setid": "5d378add-f13d-40f2-99dc-0f2340ab44b7",
+        "title": "TIROSINT SOL (LEVOTHYROXINE SODIUM) SOLUTION [IBSA PHARMA INC.]",
+        "version": 20
+      },
+      {
+        "action": "fetch",
+        "inn": "nitroglycerin",
+        "pinned_max": 16,
+        "published_date": "2026-12-23",
+        "setid": "603aa9ed-54c4-4a35-ade4-690fa44850e4",
+        "title": "RECTIV (NITROGLYCERIN) OINTMENT [ALLERGAN, INC.]",
+        "version": 18
+      },
+      {
+        "action": "fetch",
+        "inn": "alpelisib",
+        "pinned_max": 11,
+        "published_date": "2026-12-23",
+        "setid": "638069a4-aee0-46c9-9e21-54ad449c163c",
+        "title": "VIJOICE (ALPELISIB) TABLET VIJOICE (ALPELISIB) KIT VIJOICE (ALPELISIB) GRANULE [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "version": 12
+      },
+      {
+        "action": "fetch",
+        "inn": "bictegravir",
+        "pinned_max": 27,
+        "published_date": "2026-12-21",
+        "setid": "664cb8f0-1f65-441b-b0d9-ba3d798be309",
+        "title": "BIKTARVY (BICTEGRAVIR SODIUM, EMTRICITABINE, AND TENOFOVIR ALAFENAMIDE FUMARATE) TABLET [GILEAD SCIENCES, INC.]",
+        "version": 28
+      },
+      {
+        "action": "fetch",
+        "inn": "testosterone",
+        "pinned_max": 3,
+        "published_date": "2026-12-23",
+        "setid": "68b2375d-0365-4797-bc3d-63531c9f42fd",
+        "title": "TESTOSTERONE GEL [PRASCO LABORATORIES]",
+        "version": 4
+      },
+      {
+        "action": "fetch",
+        "inn": "estradiol",
+        "pinned_max": 22,
+        "published_date": "2026-12-21",
+        "setid": "6c5c47ab-28ee-11e1-bfc2-0800200c9a66",
+        "title": "MINIVELLE (ESTRADIOL) FILM, EXTENDED RELEASE [NOVEN THERAPEUTICS, LLC]",
+        "version": 23
+      },
+      {
+        "action": "fetch",
+        "inn": "umeclidinium",
+        "pinned_max": 3,
+        "published_date": "2026-12-23",
+        "setid": "6de414b1-f707-4b98-9e4b-742032ec90af",
+        "title": "UMECLIDINIUM AND VILANTEROL ELLIPTA (UMECLIDINIUM BROMIDE AND VILANTEROL TRIFENATATE) POWDER [PRASCO LABORATORIES]",
+        "version": 4
+      },
+      {
+        "action": "fetch",
+        "inn": "topiramate",
+        "pinned_max": 20,
+        "published_date": "2026-12-23",
+        "setid": "6ee00e82-799d-445e-b658-a9712c49a28e",
+        "title": "TOPIRAMATE TABLET, FILM COATED [UNICHEM PHARMACEUTICALS (USA), INC.]",
+        "version": 21
+      },
+      {
+        "action": "fetch",
+        "inn": "human-immunoglobulin-g",
+        "pinned_max": 6,
+        "published_date": "2026-12-21",
+        "setid": "6f1933e0-240f-48f4-b246-8a30e63a4160",
+        "title": "QIVIGY KTHM (HUMAN IMMUNOGLOBULIN G) INJECTION, SOLUTION [KEDRION S.P.A.]",
+        "version": 7
+      },
+      {
+        "action": "fetch",
+        "inn": "cyclosporine",
+        "pinned_max": 15,
+        "published_date": "2026-12-21",
+        "setid": "7224d810-bb96-4682-a942-3355e6e8061a",
+        "title": "RESTASIS MULTIDOSE (CYCLOSPORINE) EMULSION [ALLERGAN, INC.]",
+        "version": 16
+      },
+      {
+        "action": "fetch",
+        "inn": "bromocriptine",
+        "pinned_max": 12,
+        "published_date": "2026-12-21",
+        "setid": "72d8eefe-c066-41b6-8922-9586f1cf47a1",
+        "title": "BROMOCRIPTINE MESYLATE CAPSULE [MYLAN PHARMACEUTICALS INC.]",
+        "version": 13
+      },
+      {
+        "action": "fetch",
+        "inn": "tenofovir-alafenamide",
+        "pinned_max": 18,
+        "published_date": "2026-12-22",
+        "setid": "72e6b33c-0351-4070-9172-eeaa186c01d2",
+        "title": "VEMLIDY (TENOFOVIR ALAFENAMIDE) TABLET [GILEAD SCIENCES, INC.]",
+        "version": 19
+      },
+      {
+        "action": "pinned",
+        "inn": "labetalol",
+        "pinned_max": 12,
+        "published_date": "2026-12-18",
+        "setid": "733d6e32-ac90-4796-bf25-9d5887c897a5",
+        "title": "LABETALOL HYDROCHLORIDE TABLET, FILM COATED [METHOD PHARMACEUTICALS, LLC]",
+        "version": 12
+      },
+      {
+        "action": "fetch",
+        "inn": "eltrombopag",
+        "pinned_max": 31,
+        "published_date": "2026-12-21",
+        "setid": "7714a0ed-34bb-46e6-a0a5-b363908b22c2",
+        "title": "PROMACTA (ELTROMBOPAG OLAMINE) TABLET, FILM COATED PROMACTA (ELTROMBOPAG OLAMINE) POWDER, FOR SUSPENSION [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "version": 32
+      },
+      {
+        "action": "fetch",
+        "inn": "nitisinone",
+        "pinned_max": 1,
+        "published_date": "2026-12-21",
+        "setid": "7cf67e24-d46b-4376-bbd0-0b973c406d0d",
+        "title": "HARLIKU (NITISINONE) TABLET [CYCLE PHARMACEUTICALS LTD.]",
+        "version": 2
+      },
+      {
+        "action": "fetch",
+        "inn": "quetiapine",
+        "pinned_max": 53,
+        "published_date": "2026-12-21",
+        "setid": "8ae62aaf-f8c5-417f-baac-0098369ca322",
+        "title": "SEROQUEL (QUETIAPINE) TABLET, FILM COATED [H2-PHARMA, LLC]",
+        "version": 54
+      },
+      {
+        "action": "fetch",
+        "inn": "dantrolene",
+        "pinned_max": 10,
+        "published_date": "2026-12-21",
+        "setid": "8f7b3ac0-604d-4c78-b545-5e0f8ea3d698",
+        "title": "RYANODEX DANTROLENE SODIUM (DANTROLENE SODIUM) INJECTION, SUSPENSION [EAGLE PHARMACEUTICALS, INC.]",
+        "version": 11
+      },
+      {
+        "action": "fetch",
+        "inn": "betamethasone",
+        "pinned_max": 10,
+        "published_date": "2026-12-21",
+        "setid": "9571a031-179d-7dfb-e053-2995a90aa016",
+        "title": "BETAMETHASONE DIPROPIONATE CREAM [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+        "version": 11
+      },
+      {
+        "action": "fetch",
+        "inn": "estrogens-conjugated",
+        "pinned_max": 34,
+        "published_date": "2026-12-23",
+        "setid": "96609623-528e-4aba-cabe-7254aed816d5",
+        "title": "PREMARIN VAGINAL (CONJUGATED ESTROGENS) CREAM [WYETH PHARMACEUTICALS LLC, A SUBSIDIARY OF PFIZER INC.]",
+        "version": 35
+      },
+      {
+        "action": "pinned",
+        "inn": "donepezil",
+        "pinned_max": 34,
+        "published_date": "2026-12-18",
+        "setid": "98e451e1-e4d7-4439-a675-c5457ba20975",
+        "title": "ARICEPT (DONEPEZIL HYDROCHLORIDE) TABLET, FILM COATED ARICEPT ODT (DONEPEZIL HYDROCHLORIDE) TABLET, ORALLY DISINTEGRATING [EISAI INC.]",
+        "version": 34
+      },
+      {
+        "action": "fetch",
+        "inn": "vancomycin",
+        "pinned_max": 27,
+        "published_date": "2026-12-21",
+        "setid": "99e523d8-9bde-43cb-8434-497015e5dcbd",
+        "title": "VANCOMYCIN HYDROCHLORIDE INJECTION, SOLUTION [BAXTER HEALTHCARE CORPORATION]",
+        "version": 28
+      },
+      {
+        "action": "fetch",
+        "inn": "ocrelizumab",
+        "pinned_max": 23,
+        "published_date": "2026-12-21",
+        "setid": "9da42362-3bb5-4b83-b4bb-b59fd4e55f0d",
+        "title": "OCREVUS (OCRELIZUMAB) INJECTION [GENENTECH, INC.]",
+        "version": 25
+      },
+      {
+        "action": "fetch",
+        "inn": "sildenafil",
+        "pinned_max": 3,
+        "published_date": "2026-12-21",
+        "setid": "a17a970e-25a2-4807-9644-74e6d2bd2383",
+        "title": "SILDENAFIL (SILDENAFIL CITRATE) FILM [YARAL PHARMA INC.]",
+        "version": 4
+      },
+      {
+        "action": "pinned",
+        "inn": "alendronate",
+        "pinned_max": 28,
+        "published_date": "2026-12-18",
+        "setid": "a24fd39c-34a7-4de2-9439-781e612189ca",
+        "title": "ALENDRONATE (ALENDRONATE SODIUM) TABLET [HANGZHOU MINSHENG BINJIANG PHARMACEUTICAL CO., LTD.]",
+        "version": 28
+      },
+      {
+        "action": "fetch",
+        "inn": "phenylephrine",
+        "pinned_max": 14,
+        "published_date": "2026-12-22",
+        "setid": "a4d3fe20-f063-11e0-ac29-0002a5d5c51b",
+        "title": "PHENYLEPHRINE HYDROCHLORIDE SOLUTION/ DROPS [PARAGON BIOTECK, INC.]",
+        "version": 15
+      },
+      {
+        "action": "fetch",
+        "inn": "quetiapine",
+        "pinned_max": 50,
+        "published_date": "2026-12-21",
+        "setid": "ab959a35-d0ba-4f18-8f2e-6619d88b16e3",
+        "title": "SEROQUEL XR (QUETIAPINE) TABLET, EXTENDED RELEASE [H2-PHARMA, LLC]",
+        "version": 51
+      },
+      {
+        "action": "fetch",
+        "inn": "rituximab",
+        "pinned_max": 36,
+        "published_date": "2026-12-21",
+        "setid": "b172773b-3905-4a1c-ad95-bab4b6126563",
+        "title": "RITUXAN (RITUXIMAB) INJECTION, SOLUTION [GENENTECH, INC.]",
+        "version": 37
+      },
+      {
+        "action": "fetch",
+        "inn": "hyaluronidase-human-recombinant",
+        "pinned_max": 13,
+        "published_date": "2026-12-21",
+        "setid": "b216af61-99d0-42a3-afc2-b5bf86df1ec0",
+        "title": "OCREVUS ZUNOVO (OCRELIZUMAB AND HYALURONIDASE) INJECTION, SOLUTION [GENENTECH, INC.]",
+        "version": 14
+      },
+      {
+        "action": "fetch",
+        "inn": "caffeine",
+        "pinned_max": 5,
+        "published_date": "2026-12-23",
+        "setid": "b4fb7c77-1e82-48b7-83c5-dd04ec7c5c4e",
+        "title": "CAFFEINE CITRATE SOLUTION [FRESENIUS KABI USA, LLC]",
+        "version": 6
+      },
+      {
+        "action": "fetch",
+        "inn": "voriconazole",
+        "pinned_max": 62,
+        "published_date": "2026-12-21",
+        "setid": "b8de04a0-238d-4e0b-b0d9-7f7878b149d4",
+        "title": "VORICONAZOLE POWDER, FOR SUSPENSION [MYLAN PHARMACEUTICALS INC.]",
+        "version": 63
+      },
+      {
+        "action": "pinned",
+        "inn": "folic-acid",
+        "pinned_max": 9,
+        "published_date": "2026-12-18",
+        "setid": "b9c315ff-cecb-8b75-e053-2995a90aa204",
+        "title": "FOLIC ACID TABLET [METHOD PHARMACEUTICALS, LLC]",
+        "version": 9
+      },
+      {
+        "action": "fetch",
+        "inn": "estradiol",
+        "pinned_max": 8,
+        "published_date": "2026-12-21",
+        "setid": "bf185599-2138-4083-9c52-2b95dce09ae0",
+        "title": "ESTRADIOL FILM, EXTENDED RELEASE [NOVEN THERAPEUTICS, LLC]",
+        "version": 9
+      },
+      {
+        "action": "fetch",
+        "inn": "atovaquone",
+        "pinned_max": 5,
+        "published_date": "2026-12-22",
+        "setid": "bff4f4fc-6307-f414-e053-2a95a90ac0de",
+        "title": "ATOVAQUONE SUSPENSION [BIONPHARMA INC.]",
+        "version": 6
+      },
+      {
+        "action": "fetch",
+        "inn": "pioglitazone",
+        "pinned_max": 20,
+        "published_date": "2026-12-21",
+        "setid": "d2ddc491-88a9-4063-9150-443b4fa4330c",
+        "title": "ACTOS (PIOGLITAZONE) TABLET [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+        "version": 21
+      },
+      {
+        "action": "pinned",
+        "inn": "halobetasol",
+        "pinned_max": 5,
+        "published_date": "2026-12-18",
+        "setid": "d4bbb66a-3f9d-4091-b1b0-1cbc908432d3",
+        "title": "BRYHALI (HALOBETASOL PROPIONATE) LOTION [BAUSCH HEALTH US, LLC]",
+        "version": 5
+      },
+      {
+        "action": "fetch",
+        "inn": "bumetanide",
+        "pinned_max": 5,
+        "published_date": "2026-12-23",
+        "setid": "d6f752c5-d2bd-4f77-9611-ca2110066d1f",
+        "title": "ENBUMYST (BUMETANIDE) SPRAY [ESPERION THERAPEUTICS, INC.]",
+        "version": 6
+      },
+      {
+        "action": "pinned",
+        "inn": "phentermine",
+        "pinned_max": 2,
+        "published_date": "2026-12-18",
+        "setid": "d70f0be3-fcc7-4a1d-9a82-bb1bb21a1528",
+        "title": "PHENTERMINE HYDROCHLORIDE TABLET [CHARTWELL RX, LLC]",
+        "version": 2
+      },
+      {
+        "action": "fetch",
+        "inn": "voriconazole",
+        "pinned_max": 30,
+        "published_date": "2026-12-21",
+        "setid": "dac26bcd-7a59-401f-9f66-a0649767cece",
+        "title": "VFEND (VORICONAZOLE) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [ROERIG]",
+        "version": 31
+      },
+      {
+        "action": "pinned",
+        "inn": "clindamycin",
+        "pinned_max": 42,
+        "published_date": "2026-12-18",
+        "setid": "df9a2a41-b132-4f43-8940-b2d773b1369a",
+        "title": "CLEOCIN HYDROCHLORIDE (CLINDAMYCIN HYDROCHLORIDE) CAPSULE [PHARMACIA & UPJOHN COMPANY LLC]",
+        "version": 42
+      },
+      {
+        "action": "fetch",
+        "inn": "minocycline",
+        "pinned_max": 11,
+        "published_date": "2026-12-21",
+        "setid": "e415c323-8219-464b-9e3e-72c5a796cdaa",
+        "title": "MINOCIN (MINOCYCLINE HYDROCHLORIDE) INJECTION [MELINTA THERAPEUTICS, LLC]",
+        "version": 13
+      },
+      {
+        "action": "fetch",
+        "inn": "pyridostigmine",
+        "pinned_max": 9,
+        "published_date": "2026-12-22",
+        "setid": "e756717f-941b-42f2-ba3b-03798c005ae7",
+        "title": "PYRIDOSTIGMINE BROMIDE TABLET [METHOD PHARMACEUTICALS, LLC]",
+        "version": 10
+      },
+      {
+        "action": "fetch",
+        "inn": "ustekinumab",
+        "pinned_max": 17,
+        "published_date": "2026-12-21",
+        "setid": "e8a14922-7902-4d9f-8ba5-d91dccffed29",
+        "title": "PYZCHIVA (USTEKINUMAB-TTWE) INJECTION, SOLUTION [SANDOZ INC]",
+        "version": 19
+      },
+      {
+        "action": "pinned",
+        "inn": "natalizumab",
+        "pinned_max": 14,
+        "published_date": "2026-12-18",
+        "setid": "ef653c36-dd4b-4e71-9d2d-40b8fea24b67",
+        "title": "TYRUKO (NATALIZUMAB-SZTN) INJECTION [SANDOZ INC]",
+        "version": 14
+      },
+      {
+        "action": "fetch",
+        "inn": "denosumab",
+        "pinned_max": 5,
+        "published_date": "2026-12-22",
+        "setid": "f040a245-1be4-4962-a8b7-a13ee7fac707",
+        "title": "OZILTUS (DENOSUMAB-MOBZ) INJECTION, SOLUTION [AMNEAL PHARMACEUTICALS LLC]",
+        "version": 6
+      },
+      {
+        "action": "pinned",
+        "inn": "metoprolol",
+        "pinned_max": 12,
+        "published_date": "2026-12-18",
+        "setid": "f3817543-544a-4afa-ac7c-c1b48c1307c2",
+        "title": "METOPROLOL TARTRATE INJECTION, SOLUTION [SAGENT PHARMACEUTICALS]",
+        "version": 12
+      },
+      {
+        "action": "fetch",
+        "inn": "pioglitazone",
+        "pinned_max": 23,
+        "published_date": "2026-12-21",
+        "setid": "f8b0c917-3fdd-4a28-a47d-6225b8195458",
+        "title": "DUETACT (PIOGLITAZONE AND GLIMEPIRIDE) TABLET [TAKEDA PHARMACEUTICALS AMERICA, INC.]",
+        "version": 24
+      },
+      {
+        "action": "fetch",
+        "inn": "moxifloxacin",
+        "pinned_max": 3,
+        "published_date": "2026-12-21",
+        "setid": "f9dff08a-edb2-86de-e053-6394a90a1043",
+        "title": "MOXIFLOXACIN SOLUTION/ DROPS [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+        "version": 4
+      },
+      {
+        "action": "pinned",
+        "inn": "pegfilgrastim",
+        "pinned_max": 162,
+        "published_date": "2026-12-18",
+        "setid": "fdfe5d72-6b80-435a-afa4-c5d74dd852ce",
+        "title": "NEULASTA (PEGFILGRASTIM) KIT NEULASTA (PEGFILGRASTIM) INJECTION NEULASTA (PEGFILGRASTIM) SOLUTION [AMGEN, INC]",
+        "version": 162
+      },
+      {
+        "action": "fetch",
+        "inn": "calcipotriene",
+        "pinned_max": 9,
+        "published_date": "2026-12-23",
+        "setid": "fe7cd92a-f066-4c4a-80c8-e3f929ad4181",
+        "title": "CALCIPOTRIENE OINTMENT [PRASCO LABORATORIES]",
+        "version": 11
+      },
+      {
+        "action": "fetch",
+        "inn": "deferasirox",
+        "pinned_max": 26,
+        "published_date": "2026-12-21",
+        "setid": "fee89140-fff1-4443-9f42-24ac004fcda1",
+        "title": "JADENU (DEFERASIROX) TABLET, FILM COATED JADENU (DEFERASIROX) GRANULE [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "version": 27
+      }
+    ],
+    "commits": 47868,
+    "head_after": "844f37bfa4f0b0f128db24acc5c7a411282077ab",
+    "head_before": "0809510f6b973ac2c4db4aa0581798f7f9a54ba7",
+    "listing": {
+      "db_published_date": "Dec 23, 2026 10:19:43PM EST",
+      "from": "2026-12-18",
+      "pages": 19,
+      "rows": 1823,
+      "total_elements": 1823
+    },
+    "not_committed": [],
+    "problems": {},
+    "record_to": "2026-12-23",
+    "record_to_before": "2026-12-18",
+    "retired": []
+  }
+}

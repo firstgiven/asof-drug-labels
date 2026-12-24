@@ -1083,9 +1083,9 @@
   "ema_product_number": "EMEA/H/C/000532",
   "eu_number": "EU/1/03/270",
   "h_page": {
-    "fetched": "2026-11-01T12:27:05Z",
-    "sha256": "23925ce912b63f4bd27ff2afaa5213dd568007d365e8cd2fe55ba817479115aa",
-    "size": 46855,
+    "fetched": "2026-12-24T13:14:03Z",
+    "sha256": "4681fcb70eb753f9e62d4f1e29eb4a923b890ce82027692f47d9e754f44c16bd",
+    "size": 47147,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h270.htm"
   },
   "inn": "oxybutynin",
@@ -1094,7 +1094,7 @@
   "procedure_counts": {
     "carried_by_later_decision": 23,
     "decisions_without_annex_files": 0,
-    "procedures": 43,
+    "procedures": 44,
     "with_annex_files": 15,
     "with_decision": 15
   },
@@ -4749,6 +4749,29 @@
         "date": null,
         "number": null
       }
+    },
+    {
+      "closed": "2026-12-21",
+      "decision": {
+        "date": null,
+        "number": null
+      },
+      "ema_number": "EMA/VR/0000380212",
+      "files_anx": null,
+      "files_dec": null,
+      "id": "172065",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - Variation",
+      "updated_by": {
+        "date": null,
+        "number": null
+      }
     }
   ],
   "product_information": [
@@ -4842,7 +4865,7 @@
     "inn": "Oxybutynin",
     "mah": "Teva B.V.",
     "name": "Kentera",
-    "regenerated": "2026/05/28 11:40:12",
+    "regenerated": "2026/12/22 09:09:24",
     "status": "ACTIVE"
   }
 }

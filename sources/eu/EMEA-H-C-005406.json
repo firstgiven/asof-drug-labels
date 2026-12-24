@@ -147,26 +147,93 @@
       "text_chars": 5304,
       "type": "Centralised - Yearly update",
       "url": "https://ec.europa.eu/health/documents/community-register/2023/20230911160397/anx_160397_en.pdf"
+    },
+    {
+      "added": "2026-12-24",
+      "annex_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "closed": "2026-12-21",
+      "decision_date": "2026-12-17",
+      "decision_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "decision_number": "(2026) 9660",
+      "ema_number": "EMA/R/0000343015",
+      "fetched": "2026-12-24T13:15:17Z",
+      "fetched_url": "https://ec.europa.eu/health/documents/community-register/2026/20261217171454/anx_171454_en.pdf",
+      "procedure_id": "171454",
+      "reason": null,
+      "remark": null,
+      "sha256": "f60c8dcf748bbc7c2dba9381f4d24ce47568e21b0f704906fcb83d10212560c0",
+      "size": 1652085,
+      "status": "fetched",
+      "type": "Centralised - Renewal",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261217171454/anx_171454_en.pdf"
     }
   ],
   "dir": "EMEA-H-C-005406",
   "ema_product_number": "EMEA/H/C/005406",
   "eu_number": "EU/1/21/1621",
   "h_page": {
-    "fetched": "2026-11-01T12:53:40Z",
-    "sha256": "d408e06c99b49eaf5ebdb89f938180f375307d3a3a01d3c814088710a56cecf4",
-    "size": 18845,
+    "fetched": "2026-12-24T13:15:14Z",
+    "sha256": "84c4937367a9483f5732bd81a0d7b9d1edf29c60dce5aec34c7003439b5dfcad",
+    "size": 20513,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h1621.htm"
   },
   "inn": "risperidone",
   "name": "Okedi",
   "problems": [],
   "procedure_counts": {
-    "carried_by_later_decision": 2,
+    "carried_by_later_decision": 4,
     "decisions_without_annex_files": 0,
-    "procedures": 6,
-    "with_annex_files": 2,
-    "with_decision": 2
+    "procedures": 7,
+    "with_annex_files": 3,
+    "with_decision": 3
   },
   "procedures": [
     {
@@ -652,8 +719,8 @@
       "remark": null,
       "type": "Centralised - Notification",
       "updated_by": {
-        "date": null,
-        "number": null
+        "date": "2026-12-17",
+        "number": "(2026) 9660"
       }
     },
     {
@@ -674,6 +741,215 @@
       },
       "remark": null,
       "type": "Centralised - Variation",
+      "updated_by": {
+        "date": "2026-12-17",
+        "number": "(2026) 9660"
+      }
+    },
+    {
+      "closed": "2026-12-21",
+      "decision": {
+        "date": "2026-12-17",
+        "number": "(2026) 9660"
+      },
+      "ema_number": "EMA/R/0000343015",
+      "files_anx": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "files_dec": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "id": "171454",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - Renewal",
       "updated_by": {
         "date": null,
         "number": null
@@ -771,7 +1047,7 @@
     "inn": "risperidone",
     "mah": "Laboratorios Farmac&#233;uticos Rovi, S.A.",
     "name": "OKEDI",
-    "regenerated": "2026/05/28 11:40:40",
+    "regenerated": "2026/12/22 09:09:42",
     "status": "ACTIVE"
   }
 }

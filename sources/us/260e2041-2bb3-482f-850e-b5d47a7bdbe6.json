@@ -37,6 +37,10 @@
     {
       "published_date": "2026-10-09",
       "version": 12
+    },
+    {
+      "published_date": "2026-12-21",
+      "version": 13
     }
   ],
   "problems": {},
@@ -97,6 +101,13 @@
       "sha256": "2ee95038c03cea5f2d499909eaf21e61d882790e380fffead30f923117a68ad7",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6&version=12",
       "version": 12
+    },
+    {
+      "added": "2026-12-24",
+      "published_date": "2026-12-21",
+      "sha256": "d818617512a9472b457993a78371179f2007b18eb5fcd0cdfe513e001af02a6f",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=260e2041-2bb3-482f-850e-b5d47a7bdbe6&version=13",
+      "version": 13
     }
   ]
 }

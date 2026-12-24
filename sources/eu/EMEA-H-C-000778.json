@@ -1842,26 +1842,93 @@
       "text_chars": 4357,
       "type": "Centralised - Yearly update",
       "url": "https://ec.europa.eu/health/documents/community-register/2026/20260216168449/anx_168449_en.pdf"
+    },
+    {
+      "added": "2026-12-24",
+      "annex_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "closed": "2026-12-22",
+      "decision_date": "2026-12-21",
+      "decision_languages": [
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "it",
+        "lt",
+        "lv",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "sv"
+      ],
+      "decision_number": "(2026) 9712",
+      "ema_number": "EMA/VR/0000311114",
+      "fetched": "2026-12-24T13:14:23Z",
+      "fetched_url": "https://ec.europa.eu/health/documents/community-register/2026/20261221171877/anx_171877_en.pdf",
+      "procedure_id": "171877",
+      "reason": null,
+      "remark": null,
+      "sha256": "38c462aa5de60951dcb4be6132b86a26b536e6a1309509e0d2888dd17f8022aa",
+      "size": 581637,
+      "status": "fetched",
+      "type": "Centralised - Yearly update",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261221171877/anx_171877_en.pdf"
     }
   ],
   "dir": "EMEA-H-C-000778",
   "ema_product_number": "EMEA/H/C/000778",
   "eu_number": "EU/1/07/428",
   "h_page": {
-    "fetched": "2026-11-01T12:38:20Z",
-    "sha256": "c0ad38ba3f0d1b3a7d0c70a7792d79ab57614faba0fd1c27da71281a7325a992",
-    "size": 66459,
+    "fetched": "2026-12-24T13:14:20Z",
+    "sha256": "fd6b68c513ecbc5558666692b0b307d9523ef0306a203bd7690c2b87a28c1f9b",
+    "size": 68117,
     "url": "https://ec.europa.eu/health/documents/community-register/html/h428.htm"
   },
   "inn": "paclitaxel",
   "name": "Abraxane",
   "problems": [],
   "procedure_counts": {
-    "carried_by_later_decision": 23,
+    "carried_by_later_decision": 24,
     "decisions_without_annex_files": 0,
-    "procedures": 60,
-    "with_annex_files": 26,
-    "with_decision": 26
+    "procedures": 61,
+    "with_annex_files": 27,
+    "with_decision": 27
   },
   "procedures": [
     {
@@ -7598,8 +7665,8 @@
       "remark": null,
       "type": "Centralised - Variation",
       "updated_by": {
-        "date": null,
-        "number": null
+        "date": "2026-12-21",
+        "number": "(2026) 9712"
       }
     },
     {
@@ -7810,6 +7877,215 @@
         "date": null,
         "number": null
       }
+    },
+    {
+      "closed": "2026-12-22",
+      "decision": {
+        "date": "2026-12-21",
+        "number": "(2026) 9712"
+      },
+      "ema_number": "EMA/VR/0000311114",
+      "files_anx": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "files_dec": [
+        {
+          "code": "bg",
+          "code_oj": null
+        },
+        {
+          "code": "cs",
+          "code_oj": null
+        },
+        {
+          "code": "da",
+          "code_oj": null
+        },
+        {
+          "code": "de",
+          "code_oj": null
+        },
+        {
+          "code": "el",
+          "code_oj": null
+        },
+        {
+          "code": "en",
+          "code_oj": null
+        },
+        {
+          "code": "es",
+          "code_oj": null
+        },
+        {
+          "code": "et",
+          "code_oj": null
+        },
+        {
+          "code": "fi",
+          "code_oj": null
+        },
+        {
+          "code": "fr",
+          "code_oj": null
+        },
+        {
+          "code": "hr",
+          "code_oj": null
+        },
+        {
+          "code": "hu",
+          "code_oj": null
+        },
+        {
+          "code": "it",
+          "code_oj": null
+        },
+        {
+          "code": "lt",
+          "code_oj": null
+        },
+        {
+          "code": "lv",
+          "code_oj": null
+        },
+        {
+          "code": "mt",
+          "code_oj": null
+        },
+        {
+          "code": "nl",
+          "code_oj": null
+        },
+        {
+          "code": "pl",
+          "code_oj": null
+        },
+        {
+          "code": "pt",
+          "code_oj": null
+        },
+        {
+          "code": "ro",
+          "code_oj": null
+        },
+        {
+          "code": "sk",
+          "code_oj": null
+        },
+        {
+          "code": "sl",
+          "code_oj": null
+        },
+        {
+          "code": "sv",
+          "code_oj": null
+        }
+      ],
+      "id": "171877",
+      "oj": {
+        "date": null,
+        "number": null,
+        "page": null,
+        "series": "C"
+      },
+      "remark": null,
+      "type": "Centralised - Yearly update",
+      "updated_by": {
+        "date": null,
+        "number": null
+      }
     }
   ],
   "product_information": [
@@ -7903,7 +8179,7 @@
     "inn": "paclitaxel",
     "mah": "Bristol-Myers Squibb Pharma EEIG",
     "name": "Abraxane",
-    "regenerated": "2026/06/17 10:41:23",
+    "regenerated": "2026/12/22 14:44:57",
     "status": "ACTIVE"
   }
 }

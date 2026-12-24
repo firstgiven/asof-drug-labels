@@ -1,5 +1,5 @@
 {
-  "history_title": "ENBUMYST (BUMETANIDE) SPRAY [CORSTASIS USA LLC]",
+  "history_title": "ENBUMYST (BUMETANIDE) SPRAY [ESPERION THERAPEUTICS, INC.]",
   "inn": "bumetanide",
   "listed_versions": [
     {
@@ -17,6 +17,10 @@
     {
       "published_date": "2026-12-04",
       "version": 5
+    },
+    {
+      "published_date": "2026-12-23",
+      "version": 6
     }
   ],
   "problems": {},
@@ -48,6 +52,13 @@
       "sha256": "b0a199f8c8b6115da700aa5f6f762d6fa1668d0568a5d8b5b1c4b140270bb42c",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=d6f752c5-d2bd-4f77-9611-ca2110066d1f&version=5",
       "version": 5
+    },
+    {
+      "added": "2026-12-24",
+      "published_date": "2026-12-23",
+      "sha256": "b1e9d71c4933fef5f78357bfde9fbbbecec1b675bdf02099740a53a9296ef7c5",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=d6f752c5-d2bd-4f77-9611-ca2110066d1f&version=6",
+      "version": 6
     }
   ]
 }
