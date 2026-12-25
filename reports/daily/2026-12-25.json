@@ -1,0 +1,434 @@
+{
+  "dailymed_db_published": "Dec 24, 2026 09:05:47PM EST",
+  "date": "2026-12-25",
+  "dry_run": false,
+  "eu": {
+    "appended_count": 0,
+    "batches": [],
+    "capture": {
+      "changed": [],
+      "date": "2026-12-25",
+      "fetch_failed": [],
+      "new": [],
+      "pdf_changed": [],
+      "pi_downloaded": [],
+      "previous": "2026-12-24",
+      "products": 206,
+      "removed": []
+    },
+    "capture_problems": {
+      "EMEA-H-C-006139": {
+        "no-pi-document": "no product-information document in the EPAR documents JSON"
+      }
+    },
+    "commits": 4434,
+    "decisions": [],
+    "head_after": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+    "head_before": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+    "pending": [],
+    "pending_annexes": [],
+    "problems": {},
+    "record_to": "2026-12-21",
+    "watch": []
+  },
+  "manifest": {
+    "eu": {
+      "build_date": "2026-12-24",
+      "commits": 4434,
+      "head": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+      "record_to": "2026-12-21"
+    },
+    "us": {
+      "build_date": "2026-12-25",
+      "commits": 47879,
+      "head": "010ae47f63e28cfd0ebfa3a26b3721e9014d12b8",
+      "record_to": "2026-12-24"
+    }
+  },
+  "readme": "written",
+  "run": {
+    "batch": {
+      "eu": "2026-12-25",
+      "us": "2026-12-25"
+    },
+    "budget": 2000,
+    "date": "2026-12-25",
+    "eu_crosswalk": {},
+    "mode": "network",
+    "requests": {
+      "dailymed.nlm.nih.gov": 30,
+      "ec.europa.eu": 206,
+      "www.ema.europa.eu": 2
+    },
+    "requests_total": 238,
+    "seconds": 142.5,
+    "started": "2026-12-25T12:57:45Z",
+    "transient_retries": {
+      "count": 0,
+      "statuses": {}
+    }
+  },
+  "summary": "Daily update 2026-12-25: 11 US versions, 0 EU decisions appended; US record to 2026-12-24, EU record to 2026-12-21",
+  "sweep": false,
+  "tags": {
+    "eu": {
+      "commit": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+      "object": "17cd80e15531c9f47ef09fed3c4d8f59e350ddb2",
+      "tag": "daily/2026-12-25"
+    },
+    "us": {
+      "commit": "010ae47f63e28cfd0ebfa3a26b3721e9014d12b8",
+      "object": "7274b578e381eb3525c1932475e406e98d73c00d",
+      "tag": "daily/2026-12-25"
+    }
+  },
+  "us": {
+    "appended": [
+      {
+        "added": "2026-12-25",
+        "commit": "87523e327b468210ff61dacb3cf658d7e2969b33",
+        "inn": "abiraterone",
+        "published_date": "2026-12-24",
+        "setid": "0ef857ee-2bfc-4d27-a417-ad58fc3a6ff6",
+        "title": "ABIRATERONE (ABIRATERONE ACETATE) TABLET [CIVICASCRIPT, LLC]",
+        "version": 5
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "3af0fff81fe92f3451a25cd88701ee904f798fe7",
+        "inn": "ruxolitinib",
+        "published_date": "2026-12-24",
+        "setid": "24da5509-6631-4795-9d42-273faecd08e7",
+        "title": "OPZELURA (RUXOLITINIB) CREAM [INCYTE CORPORATION]",
+        "version": 15
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "080f6862f3719b0c4ff6d5d675f54479820e2874",
+        "inn": "pirfenidone",
+        "published_date": "2026-12-24",
+        "setid": "2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e",
+        "title": "ESBRIET (PIRFENIDONE) TABLET, COATED [GENENTECH, INC.]",
+        "version": 22
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "dee9f053c334da6ee025f2aaa17c485aec6a357e",
+        "inn": "doxepin",
+        "published_date": "2026-12-24",
+        "setid": "5f0f6fee-2497-4915-b58b-bf369efcfd79",
+        "title": "DOXEPIN HYDROCHLORIDE CAPSULE [EPIC PHARMA, LLC]",
+        "version": 6
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "f2689fe3cd5dfcb45661e5390435a381295c8c04",
+        "inn": "ustekinumab",
+        "published_date": "2026-12-24",
+        "setid": "66085e17-e3f2-4196-8c81-87448e804b0c",
+        "title": "STEQEYMA (USTEKINUMAB-STBA) INJECTION, SOLUTION [CELLTRION USA, INC.]",
+        "version": 14
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "e7d0408df2f0000b4a3a9d9b4246cf43a5d12e13",
+        "inn": "mesalamine",
+        "published_date": "2026-12-24",
+        "setid": "89d91601-152b-4398-bebe-af1c023e9935",
+        "title": "CANASA (MESALAMINE) SUPPOSITORY [ALLERGAN, INC.]",
+        "version": 34
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "4a992343aaf8ba0b16cc70ecf799b3ad160dfa59",
+        "inn": "rituximab",
+        "published_date": "2026-12-24",
+        "setid": "9af3ddc7-4217-417a-ac89-8704edc5bc44",
+        "title": "TRUXIMA (RITUXIMAB-ABBS) INJECTION, SOLUTION [CEPHALON, INC.]",
+        "version": 17
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "861f85dc371413570e50ac585ef2515e5395fd09",
+        "inn": "amivantamab",
+        "published_date": "2026-12-24",
+        "setid": "9e58b045-e352-4f62-99bf-77fae1bebc69",
+        "title": "RYBREVANT FASPRO (AMIVANTAMAB AND HYALURONIDASE-LPUJ (HUMAN RECOMBINANT)) INJECTION [JANSSEN BIOTECH, INC.]",
+        "version": 8
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "ba226b86991548326b2625d4e55abd1b9f921850",
+        "inn": "interferon-beta-1a",
+        "published_date": "2026-12-24",
+        "setid": "d70a39cc-de15-4c12-a1ec-8063b69ea0e1",
+        "title": "AVONEX (INTERFERON BETA-1A) KIT AVONEX PEN (INTERFERON BETA-1A) INJECTION, SOLUTION AVONEX (INTERFERON BETA-1A) INJECTION, SOLUTION [BIOGEN INC.]",
+        "version": 24
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "beb14ab72672dfaec88eb566b2fdd564c20bfecc",
+        "inn": "hydralazine",
+        "published_date": "2026-12-24",
+        "setid": "e7bfec3d-5222-4a26-8f99-6c2a28e14aa6",
+        "title": "HYDRALAZINE HYDROCHLORIDE TABLET [ASCEND LABORATORIES, LLC]",
+        "version": 6
+      },
+      {
+        "added": "2026-12-25",
+        "commit": "010ae47f63e28cfd0ebfa3a26b3721e9014d12b8",
+        "inn": "ruxolitinib",
+        "published_date": "2026-12-24",
+        "setid": "f1c82580-87ae-11e0-bc84-0002a5d5c51b",
+        "title": "JAKAFI (RUXOLITINIB) TABLET JAKAFI XR (RUXOLITINIB) TABLET, EXTENDED RELEASE [INCYTE CORPORATION]",
+        "version": 43
+      }
+    ],
+    "appended_count": 11,
+    "batches": [
+      "2026-12-25"
+    ],
+    "candidates": [
+      {
+        "action": "pinned",
+        "inn": "carvedilol",
+        "pinned_max": 4,
+        "published_date": "2026-12-23",
+        "setid": "07c619c6-4a0c-445e-94fa-664a54f68a39",
+        "title": "COREG (CARVEDILOL) TABLET, FILM COATED [WAYLIS THERAPEUTICS LLC]",
+        "version": 4
+      },
+      {
+        "action": "pinned",
+        "inn": "clomipramine",
+        "pinned_max": 8,
+        "published_date": "2026-12-23",
+        "setid": "0bbee292-0fba-4606-9c8e-4723742682c0",
+        "title": "CLOMIPRAMINE HYDROCHLORIDE (CLOMIPRAMINE HYDROCHLORIDE) CAPSULE [MICRO LABS LIMITED]",
+        "version": 8
+      },
+      {
+        "action": "pinned",
+        "inn": "testosterone",
+        "pinned_max": 5,
+        "published_date": "2026-12-23",
+        "setid": "0d84e5a6-11e9-4940-8991-21c611c4c32f",
+        "title": "TESTOSTERONE GEL [PRASCO LABORATORIES]",
+        "version": 5
+      },
+      {
+        "action": "fetch",
+        "inn": "abiraterone",
+        "pinned_max": 4,
+        "published_date": "2026-12-24",
+        "setid": "0ef857ee-2bfc-4d27-a417-ad58fc3a6ff6",
+        "title": "ABIRATERONE (ABIRATERONE ACETATE) TABLET [CIVICASCRIPT, LLC]",
+        "version": 5
+      },
+      {
+        "action": "fetch",
+        "inn": "ruxolitinib",
+        "pinned_max": 14,
+        "published_date": "2026-12-24",
+        "setid": "24da5509-6631-4795-9d42-273faecd08e7",
+        "title": "OPZELURA (RUXOLITINIB) CREAM [INCYTE CORPORATION]",
+        "version": 15
+      },
+      {
+        "action": "fetch",
+        "inn": "pirfenidone",
+        "pinned_max": 21,
+        "published_date": "2026-12-24",
+        "setid": "2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e",
+        "title": "ESBRIET (PIRFENIDONE) TABLET, COATED [GENENTECH, INC.]",
+        "version": 22
+      },
+      {
+        "action": "pinned",
+        "inn": "dronabinol",
+        "pinned_max": 2,
+        "published_date": "2026-12-23",
+        "setid": "495aabae-3597-49dc-a5af-e328bcd937b7",
+        "title": "DRONABINOL SOLUTION [WELLHOUSE PHARMA, LLC]",
+        "version": 2
+      },
+      {
+        "action": "pinned",
+        "inn": "voriconazole",
+        "pinned_max": 18,
+        "published_date": "2026-12-23",
+        "setid": "4cbac6ad-0faa-4181-a830-27a9f1536b7a",
+        "title": "VORICONAZOLE TABLET, FILM COATED [GLENMARK PHARMACEUTICALS INC., USA]",
+        "version": 18
+      },
+      {
+        "action": "fetch",
+        "inn": "doxepin",
+        "pinned_max": 5,
+        "published_date": "2026-12-24",
+        "setid": "5f0f6fee-2497-4915-b58b-bf369efcfd79",
+        "title": "DOXEPIN HYDROCHLORIDE CAPSULE [EPIC PHARMA, LLC]",
+        "version": 6
+      },
+      {
+        "action": "pinned",
+        "inn": "nitroglycerin",
+        "pinned_max": 18,
+        "published_date": "2026-12-23",
+        "setid": "603aa9ed-54c4-4a35-ade4-690fa44850e4",
+        "title": "RECTIV (NITROGLYCERIN) OINTMENT [ALLERGAN, INC.]",
+        "version": 18
+      },
+      {
+        "action": "pinned",
+        "inn": "alpelisib",
+        "pinned_max": 12,
+        "published_date": "2026-12-23",
+        "setid": "638069a4-aee0-46c9-9e21-54ad449c163c",
+        "title": "VIJOICE (ALPELISIB) TABLET VIJOICE (ALPELISIB) KIT VIJOICE (ALPELISIB) GRANULE [NOVARTIS PHARMACEUTICALS CORPORATION]",
+        "version": 12
+      },
+      {
+        "action": "fetch",
+        "inn": "ustekinumab",
+        "pinned_max": 13,
+        "published_date": "2026-12-24",
+        "setid": "66085e17-e3f2-4196-8c81-87448e804b0c",
+        "title": "STEQEYMA (USTEKINUMAB-STBA) INJECTION, SOLUTION [CELLTRION USA, INC.]",
+        "version": 14
+      },
+      {
+        "action": "pinned",
+        "inn": "testosterone",
+        "pinned_max": 4,
+        "published_date": "2026-12-23",
+        "setid": "68b2375d-0365-4797-bc3d-63531c9f42fd",
+        "title": "TESTOSTERONE GEL [PRASCO LABORATORIES]",
+        "version": 4
+      },
+      {
+        "action": "pinned",
+        "inn": "umeclidinium",
+        "pinned_max": 4,
+        "published_date": "2026-12-23",
+        "setid": "6de414b1-f707-4b98-9e4b-742032ec90af",
+        "title": "UMECLIDINIUM AND VILANTEROL ELLIPTA (UMECLIDINIUM BROMIDE AND VILANTEROL TRIFENATATE) POWDER [PRASCO LABORATORIES]",
+        "version": 4
+      },
+      {
+        "action": "pinned",
+        "inn": "topiramate",
+        "pinned_max": 21,
+        "published_date": "2026-12-23",
+        "setid": "6ee00e82-799d-445e-b658-a9712c49a28e",
+        "title": "TOPIRAMATE TABLET, FILM COATED [UNICHEM PHARMACEUTICALS (USA), INC.]",
+        "version": 21
+      },
+      {
+        "action": "fetch",
+        "inn": "mesalamine",
+        "pinned_max": 33,
+        "published_date": "2026-12-24",
+        "setid": "89d91601-152b-4398-bebe-af1c023e9935",
+        "title": "CANASA (MESALAMINE) SUPPOSITORY [ALLERGAN, INC.]",
+        "version": 34
+      },
+      {
+        "action": "pinned",
+        "inn": "estrogens-conjugated",
+        "pinned_max": 35,
+        "published_date": "2026-12-23",
+        "setid": "96609623-528e-4aba-cabe-7254aed816d5",
+        "title": "PREMARIN VAGINAL (CONJUGATED ESTROGENS) CREAM [WYETH PHARMACEUTICALS LLC, A SUBSIDIARY OF PFIZER INC.]",
+        "version": 35
+      },
+      {
+        "action": "fetch",
+        "inn": "rituximab",
+        "pinned_max": 16,
+        "published_date": "2026-12-24",
+        "setid": "9af3ddc7-4217-417a-ac89-8704edc5bc44",
+        "title": "TRUXIMA (RITUXIMAB-ABBS) INJECTION, SOLUTION [CEPHALON, INC.]",
+        "version": 17
+      },
+      {
+        "action": "fetch",
+        "inn": "amivantamab",
+        "pinned_max": 7,
+        "published_date": "2026-12-24",
+        "setid": "9e58b045-e352-4f62-99bf-77fae1bebc69",
+        "title": "RYBREVANT FASPRO (AMIVANTAMAB AND HYALURONIDASE-LPUJ (HUMAN RECOMBINANT)) INJECTION [JANSSEN BIOTECH, INC.]",
+        "version": 8
+      },
+      {
+        "action": "pinned",
+        "inn": "caffeine",
+        "pinned_max": 6,
+        "published_date": "2026-12-23",
+        "setid": "b4fb7c77-1e82-48b7-83c5-dd04ec7c5c4e",
+        "title": "CAFFEINE CITRATE SOLUTION [FRESENIUS KABI USA, LLC]",
+        "version": 6
+      },
+      {
+        "action": "pinned",
+        "inn": "bumetanide",
+        "pinned_max": 6,
+        "published_date": "2026-12-23",
+        "setid": "d6f752c5-d2bd-4f77-9611-ca2110066d1f",
+        "title": "ENBUMYST (BUMETANIDE) SPRAY [ESPERION THERAPEUTICS, INC.]",
+        "version": 6
+      },
+      {
+        "action": "fetch",
+        "inn": "interferon-beta-1a",
+        "pinned_max": 23,
+        "published_date": "2026-12-24",
+        "setid": "d70a39cc-de15-4c12-a1ec-8063b69ea0e1",
+        "title": "AVONEX (INTERFERON BETA-1A) KIT AVONEX PEN (INTERFERON BETA-1A) INJECTION, SOLUTION AVONEX (INTERFERON BETA-1A) INJECTION, SOLUTION [BIOGEN INC.]",
+        "version": 24
+      },
+      {
+        "action": "fetch",
+        "inn": "hydralazine",
+        "pinned_max": 5,
+        "published_date": "2026-12-24",
+        "setid": "e7bfec3d-5222-4a26-8f99-6c2a28e14aa6",
+        "title": "HYDRALAZINE HYDROCHLORIDE TABLET [ASCEND LABORATORIES, LLC]",
+        "version": 6
+      },
+      {
+        "action": "fetch",
+        "inn": "ruxolitinib",
+        "pinned_max": 42,
+        "published_date": "2026-12-24",
+        "setid": "f1c82580-87ae-11e0-bc84-0002a5d5c51b",
+        "title": "JAKAFI (RUXOLITINIB) TABLET JAKAFI XR (RUXOLITINIB) TABLET, EXTENDED RELEASE [INCYTE CORPORATION]",
+        "version": 43
+      },
+      {
+        "action": "pinned",
+        "inn": "calcipotriene",
+        "pinned_max": 11,
+        "published_date": "2026-12-23",
+        "setid": "fe7cd92a-f066-4c4a-80c8-e3f929ad4181",
+        "title": "CALCIPOTRIENE OINTMENT [PRASCO LABORATORIES]",
+        "version": 11
+      }
+    ],
+    "commits": 47879,
+    "head_after": "010ae47f63e28cfd0ebfa3a26b3721e9014d12b8",
+    "head_before": "844f37bfa4f0b0f128db24acc5c7a411282077ab",
+    "listing": {
+      "db_published_date": "Dec 24, 2026 09:05:47PM EST",
+      "from": "2026-12-23",
+      "pages": 8,
+      "rows": 722,
+      "total_elements": 722
+    },
+    "not_committed": [],
+    "problems": {},
+    "record_to": "2026-12-24",
+    "record_to_before": "2026-12-23",
+    "retired": []
+  }
+}

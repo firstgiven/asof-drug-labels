@@ -1,5 +1,5 @@
 {
-  "history_title": "ESBRIET (PIRFENIDONE) CAPSULE ESBRIET (PIRFENIDONE) TABLET, COATED [GENENTECH, INC.]",
+  "history_title": "ESBRIET (PIRFENIDONE) TABLET, COATED [GENENTECH, INC.]",
   "inn": "pirfenidone",
   "listed_versions": [
     {
@@ -69,6 +69,10 @@
     {
       "published_date": "2025-12-18",
       "version": 21
+    },
+    {
+      "published_date": "2026-12-24",
+      "version": 22
     }
   ],
   "problems": {},
@@ -177,6 +181,13 @@
       "sha256": "63843a1d28d0f3356fc466bbbd18e9c492d6da700d922ef20f5f42e9d7c33eb5",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e&version=21",
       "version": 21
+    },
+    {
+      "added": "2026-12-25",
+      "published_date": "2026-12-24",
+      "sha256": "806382744e8912e2bc3551f2e12076cfed55ae54bff9726d53c61133448e4b96",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e&version=22",
+      "version": 22
     }
   ]
 }
