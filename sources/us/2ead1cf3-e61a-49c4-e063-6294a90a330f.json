@@ -5,6 +5,10 @@
     {
       "published_date": "2025-03-03",
       "version": 1
+    },
+    {
+      "published_date": "2026-12-25",
+      "version": 2
     }
   ],
   "problems": {},
@@ -17,6 +21,13 @@
       "sha256": "cdb51343df43b0204ab43b4c5af3e9a5010d8f896b07b42f7987a3cd84312d46",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=2ead1cf3-e61a-49c4-e063-6294a90a330f&version=1",
       "version": 1
+    },
+    {
+      "added": "2026-12-26",
+      "published_date": "2026-12-25",
+      "sha256": "99b8d0d72b7962329f945744d9bc8a63617340420f63dc18710baec2b0e4358d",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=2ead1cf3-e61a-49c4-e063-6294a90a330f&version=2",
+      "version": 2
     }
   ]
 }

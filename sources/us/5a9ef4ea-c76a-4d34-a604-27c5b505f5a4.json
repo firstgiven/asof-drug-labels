@@ -1,5 +1,5 @@
 {
-  "history_title": "VICTOZA (LIRAGLUTIDE) INJECTION [NOVO NORDISK]",
+  "history_title": "VICTOZA (LIRAGLUTIDE) INJECTION [NOVO NORDISK PHARMACEUTICAL INDUSTRIES, LP]",
   "inn": "liraglutide",
   "listed_versions": [
     {
@@ -117,6 +117,10 @@
     {
       "published_date": "2025-11-17",
       "version": 31
+    },
+    {
+      "published_date": "2026-12-25",
+      "version": 32
     }
   ],
   "problems": {},
@@ -297,6 +301,13 @@
       "sha256": "45cab43a2c99c5d827454267262782cdb234b07b58eab106876155e869214122",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=5a9ef4ea-c76a-4d34-a604-27c5b505f5a4&version=31",
       "version": 31
+    },
+    {
+      "added": "2026-12-26",
+      "published_date": "2026-12-25",
+      "sha256": "8b8b8e9324b4ee852ec512fbc8ace43005fd5a4cd0d1a7f764793fb0c0a3bef0",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=5a9ef4ea-c76a-4d34-a604-27c5b505f5a4&version=32",
+      "version": 32
     }
   ]
 }

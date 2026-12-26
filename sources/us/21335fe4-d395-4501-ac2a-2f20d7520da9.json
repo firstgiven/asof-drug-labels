@@ -1,5 +1,5 @@
 {
-  "history_title": "XULTOPHY 100/3.6 (INSULIN DEGLUDEC AND LIRAGLUTIDE) INJECTION, SOLUTION [NOVO NORDISK]",
+  "history_title": "XULTOPHY 100/3.6 (INSULIN DEGLUDEC AND LIRAGLUTIDE) INJECTION, SOLUTION [NOVO NORDISK PHARMACEUTICAL INDUSTRIES, LP]",
   "inn": "insulin-degludec",
   "listed_versions": [
     {
@@ -57,6 +57,10 @@
     {
       "published_date": "2025-11-17",
       "version": 14
+    },
+    {
+      "published_date": "2026-12-25",
+      "version": 15
     }
   ],
   "problems": {},
@@ -147,6 +151,13 @@
       "sha256": "598c607d8070dfd96263ae49445aaf439690f22a436443de1c266552b6c21010",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=21335fe4-d395-4501-ac2a-2f20d7520da9&version=14",
       "version": 14
+    },
+    {
+      "added": "2026-12-26",
+      "published_date": "2026-12-25",
+      "sha256": "9c4cc44a0ee1989e47e66b291f16ba87af423b0311d390c3d9518254d43df040",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=21335fe4-d395-4501-ac2a-2f20d7520da9&version=15",
+      "version": 15
     }
   ]
 }
