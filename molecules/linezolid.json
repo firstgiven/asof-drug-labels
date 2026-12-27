@@ -181,6 +181,7 @@
       "setid": "ce57225b-4580-442b-8c48-8045297cbb50",
       "source": "openfda",
       "spl_version": 4,
+      "status": "retired",
       "title": "ZYVOX (LINEZOLID) INJECTION, SOLUTION [HP HALDEN PHARMA AS]",
       "upload_date": "2024-05-30"
     },
@@ -214,6 +215,7 @@
       "setid": "b0c75e79-bf29-4f1d-a45d-ae28398a52d9",
       "source": "openfda",
       "spl_version": 4,
+      "status": "retired",
       "title": "ZYVOX (LINEZOLID) INJECTION [HP HALDEN PHARMA AS]",
       "upload_date": "2024-05-30"
     },
@@ -247,6 +249,7 @@
       "setid": "efe6818c-b798-4d1d-8196-6447a305ad71",
       "source": "openfda",
       "spl_version": 4,
+      "status": "retired",
       "title": "ZYVOX (LINEZOLID) INJECTION, SOLUTION [HP HALDEN PHARMA AS]",
       "upload_date": "2024-05-30"
     },

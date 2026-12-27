@@ -7,11 +7,11 @@ What US and EU drug labels said on any date, as git history. Each published labe
 | | US (DailyMed) | EU (Union Register) |
 | --- | --- | --- |
 | Molecules | <!-- n:molecules -->503<!-- /n --> selected | <!-- n:eu_products -->206<!-- /n --> with a reference product |
-| Labels | <!-- n:us_labels -->5,393<!-- /n --> DailyMed setids, <!-- n:us_retired_labels -->1,448<!-- /n --> of them retired | <!-- n:eu_products -->206<!-- /n --> centrally authorised products |
-| Versions (commits) | <!-- n:us_versions -->47,898<!-- /n --> label versions | <!-- n:eu_versions -->4,434<!-- /n --> Annex I versions, <!-- n:eu_corrigenda -->59<!-- /n --> of them corrigenda |
+| Labels | <!-- n:us_labels -->5,393<!-- /n --> DailyMed setids, <!-- n:us_retired_labels -->1,453<!-- /n --> of them retired | <!-- n:eu_products -->206<!-- /n --> centrally authorised products |
+| Versions (commits) | <!-- n:us_versions -->47,900<!-- /n --> label versions | <!-- n:eu_versions -->4,434<!-- /n --> Annex I versions, <!-- n:eu_corrigenda -->59<!-- /n --> of them corrigenda |
 | Record | <!-- n:us_record_from -->2006-07-13<!-- /n --> to <!-- n:us_record_to -->2026-12-25<!-- /n --> | <!-- n:eu_record_from -->1996-02-14<!-- /n --> to <!-- n:eu_record_to -->2026-12-21<!-- /n --> |
 
-DailyMed lists <!-- n:us_listed_versions -->48,339<!-- /n --> versions for these setids; <!-- n:us_fetched_pct -->99.09<!-- /n -->% are in the repo and the rest are logged with a reason in [`reports/coverage-us.json`](reports/coverage-us.json). Build date, HEAD and converter version of each corpus are in [`manifest.json`](manifest.json), from which `tools/readme_numbers.py` regenerates every number here.
+DailyMed lists <!-- n:us_listed_versions -->48,341<!-- /n --> versions for these setids; <!-- n:us_fetched_pct -->99.09<!-- /n -->% are in the repo and the rest are logged with a reason in [`reports/coverage-us.json`](reports/coverage-us.json). Build date, HEAD and converter version of each corpus are in [`manifest.json`](manifest.json), from which `tools/readme_numbers.py` regenerates every number here.
 
 ## Quick start
 

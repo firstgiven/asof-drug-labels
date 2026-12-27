@@ -1,5 +1,5 @@
 {
-  "history_title": "ZYVOX (LINEZOLID) INJECTION, SOLUTION [HP HALDEN PHARMA AS]",
+  "history_title": null,
   "inn": "linezolid",
   "listed_versions": [
     {
@@ -16,9 +16,10 @@
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-27",
   "setid": "efe6818c-b798-4d1d-8196-6447a305ad71",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2018-06-11",

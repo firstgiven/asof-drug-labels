@@ -1,5 +1,5 @@
 {
-  "history_title": "PEMETREXED (PEMETREXED DISODIUM) INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION [BLUEPOINT LABORATORIES]",
+  "history_title": null,
   "inn": "pemetrexed",
   "listed_versions": [
     {
@@ -13,12 +13,17 @@
     {
       "published_date": "2023-10-11",
       "version": 3
+    },
+    {
+      "published_date": "2026-12-21",
+      "version": 4
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-27",
   "setid": "4cc1574b-3d2f-489b-9ad3-55695bb97200",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2022-09-01",
@@ -37,6 +42,13 @@
       "sha256": "d77910c64108665c80f98206abd3561c71f9ce506abaaa76ac15ab580543d0ad",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=4cc1574b-3d2f-489b-9ad3-55695bb97200&version=3",
       "version": 3
+    },
+    {
+      "added": "2026-12-27",
+      "published_date": "2026-12-21",
+      "sha256": "af7573d0c8797a5612a458ae6cc110aa6db681c70bb6ba9508d4415df1d1db80",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1005908",
+      "version": 4
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "history_title": "ENALAPRIL MALEATE TABLET [OCEANSIDE PHARMACEUTICALS]",
+  "history_title": null,
   "inn": "enalapril",
   "listed_versions": [
     {
@@ -33,12 +33,17 @@
     {
       "published_date": "2026-12-02",
       "version": 8
+    },
+    {
+      "published_date": "2026-12-23",
+      "version": 9
     }
   ],
   "problems": {},
+  "retired_on": "2026-12-27",
   "setid": "ebd2a62d-a704-4f8a-a104-749a5296502f",
   "source": "dailymed",
-  "status": "current",
+  "status": "retired",
   "versions": [
     {
       "published_date": "2015-04-02",
@@ -88,6 +93,13 @@
       "sha256": "6e50708aa17c7cdcf315dfaa33d2771c1940c5837c694fdfec4d5ea5db8abab1",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=ebd2a62d-a704-4f8a-a104-749a5296502f&version=8",
       "version": 8
+    },
+    {
+      "added": "2026-12-27",
+      "published_date": "2026-12-23",
+      "sha256": "71e0ec07abb077da1fae3ee15f57a6adbe642601219e84075399f1d3bf13d2da",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getArchivalFile.cfm?archive_id=1007212",
+      "version": 9
     }
   ]
 }
