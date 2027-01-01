@@ -1,5 +1,5 @@
 {
-  "history_title": "CLOTRIMAZOLE LOZENGE [HIKMA PHARMACUTICALS USA USA INC.]",
+  "history_title": "CLOTRIMAZOLE LOZENGE [HIKMA PHARMACEUTICALS USA INC.]",
   "inn": "clotrimazole",
   "listed_versions": [
     {
@@ -49,6 +49,10 @@
     {
       "published_date": "2024-05-15",
       "version": 14
+    },
+    {
+      "published_date": "2026-12-31",
+      "version": 15
     }
   ],
   "problems": {},
@@ -127,6 +131,13 @@
       "sha256": "3dd4055c19a48b47687857fd3d0156dd51e5ee064cd54504b43c63f62fd5b035",
       "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=0bc4b876-ddee-4f03-b44f-544348739a26&version=14",
       "version": 14
+    },
+    {
+      "added": "2027-01-01",
+      "published_date": "2026-12-31",
+      "sha256": "a8c90effcb75bb784c9e4d7a84ee3c206c36aea3fa60988be5104cb6e2b9a6f3",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?type=zip&setid=0bc4b876-ddee-4f03-b44f-544348739a26&version=15",
+      "version": 15
     }
   ]
 }
