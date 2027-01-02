@@ -1,0 +1,281 @@
+{
+  "dailymed_db_published": "Jan 01, 2027 09:00:38PM EST",
+  "date": "2027-01-02",
+  "dry_run": false,
+  "eu": {
+    "appended_count": 0,
+    "batches": [],
+    "capture": {
+      "changed": [],
+      "date": "2027-01-02",
+      "fetch_failed": [],
+      "new": [],
+      "pdf_changed": [],
+      "pi_downloaded": [],
+      "previous": "2027-01-01",
+      "products": 206,
+      "removed": []
+    },
+    "capture_problems": {
+      "EMEA-H-C-006139": {
+        "no-pi-document": "no product-information document in the EPAR documents JSON"
+      }
+    },
+    "commits": 4434,
+    "decisions": [],
+    "head_after": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+    "head_before": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+    "pending": [],
+    "pending_annexes": [],
+    "problems": {},
+    "record_to": "2026-12-21",
+    "watch": []
+  },
+  "manifest": {
+    "eu": {
+      "build_date": "2026-12-24",
+      "commits": 4434,
+      "head": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+      "record_to": "2026-12-21"
+    },
+    "us": {
+      "build_date": "2027-01-02",
+      "commits": 47934,
+      "head": "b2c4f37f119ba475cc829b0c8377e49415e98430",
+      "record_to": "2027-01-01"
+    }
+  },
+  "readme": "written",
+  "run": {
+    "batch": {
+      "eu": "2027-01-02",
+      "us": "2027-01-02"
+    },
+    "budget": 2000,
+    "date": "2027-01-02",
+    "eu_crosswalk": {},
+    "mode": "network",
+    "requests": {
+      "dailymed.nlm.nih.gov": 26,
+      "ec.europa.eu": 206,
+      "www.ema.europa.eu": 2
+    },
+    "requests_total": 234,
+    "seconds": 139.7,
+    "started": "2027-01-02T12:55:34Z",
+    "transient_retries": {
+      "count": 0,
+      "statuses": {}
+    }
+  },
+  "summary": "Daily update 2027-01-02: 8 US versions, 0 EU decisions appended; US record to 2027-01-01, EU record to 2026-12-21",
+  "sweep": false,
+  "tags": {
+    "eu": {
+      "commit": "b937c5eaa0f62c7a926cabc412bead651ac5bff1",
+      "object": "4e8907bd591dc54aeb71f98cc9929b7046e0e282",
+      "tag": "daily/2027-01-02"
+    },
+    "us": {
+      "commit": "b2c4f37f119ba475cc829b0c8377e49415e98430",
+      "object": "7d78eecaaa28e4b6423769a74e98b19d2a2f37da",
+      "tag": "daily/2027-01-02"
+    }
+  },
+  "us": {
+    "appended": [
+      {
+        "added": "2027-01-02",
+        "commit": "40185e707b237a39aa11d5e393b80a96d5ed0041",
+        "inn": "amoxicillin",
+        "published_date": "2027-01-01",
+        "setid": "5002cce4-0abc-4446-888c-47396549d4da",
+        "title": "AMOXICILLIN CAPSULE [CHARTWELL RX, LLC]",
+        "version": 3
+      },
+      {
+        "added": "2027-01-02",
+        "commit": "c2db3a5e584ccb85a127b9026b74a8dc1ab4add9",
+        "inn": "levodopa",
+        "published_date": "2027-01-01",
+        "setid": "5217a6ec-cc26-4acc-b2da-17f6545c3b60",
+        "title": "CARBIDOPA AND LEVODOPA TABLET, EXTENDED RELEASE [ACCORD HEALTHCARE, INC.]",
+        "version": 13
+      },
+      {
+        "added": "2027-01-02",
+        "commit": "93bf633e4ff762fa550290a461da7fe37a438503",
+        "inn": "insulin-glargine",
+        "published_date": "2027-01-01",
+        "setid": "5328761e-59d3-ca7a-e063-6394a90ae810",
+        "title": "LANGLARA (INSULIN GLARGINE-ALDY) INJECTION, SOLUTION [LANEXA BIOLOGICS, LLC]",
+        "version": 8
+      },
+      {
+        "added": "2027-01-02",
+        "commit": "0f75e58d7aa57f70e503e46d9e94755b4bc279c9",
+        "inn": "diclofenac",
+        "published_date": "2027-01-01",
+        "setid": "698690a7-4978-4457-b123-0a670bbab481",
+        "title": "DICLOFENAC POTASSIUM CAPSULE, LIQUID FILLED [LEADING PHARMA, LLC]",
+        "version": 3
+      },
+      {
+        "added": "2027-01-02",
+        "commit": "67682237cf5e6c51ac068f8f65cf220dbfd09762",
+        "inn": "cyclosporine",
+        "published_date": "2027-01-01",
+        "setid": "7224d810-bb96-4682-a942-3355e6e8061a",
+        "title": "RESTASIS MULTIDOSE (CYCLOSPORINE) EMULSION [ALLERGAN, INC.]",
+        "version": 17
+      },
+      {
+        "added": "2027-01-02",
+        "commit": "f53e62abfe5f73150e18463593905c192583f829",
+        "inn": "levonorgestrel",
+        "published_date": "2027-01-01",
+        "setid": "aaf0eb2a-f88a-4f26-a445-0fd30176c326",
+        "title": "LILETTA (LEVONORGESTREL) INTRAUTERINE DEVICE [ALLERGAN, INC.]",
+        "version": 23
+      },
+      {
+        "added": "2027-01-02",
+        "commit": "59595d336855a23a2a78267fae9b04c8dd17e3f7",
+        "inn": "oseltamivir",
+        "published_date": "2027-01-01",
+        "setid": "ee3c9555-60f2-4f82-a760-11983c86e97b",
+        "title": "TAMIFLU (OSELTAMIVIR PHOSPHATE) CAPSULE TAMIFLU (OSELTAMIVIR PHOSPHATE) POWDER, FOR SUSPENSION [GENENTECH, INC.]",
+        "version": 48
+      },
+      {
+        "added": "2027-01-02",
+        "commit": "b2c4f37f119ba475cc829b0c8377e49415e98430",
+        "inn": "clomipramine",
+        "published_date": "2027-01-01",
+        "setid": "fa0d4de8-c96e-429d-a65c-928afbf46863",
+        "title": "CLOMIPRAMINE HYDROCHLORIDE CAPSULE [LEADING PHARMA, LLC]",
+        "version": 12
+      }
+    ],
+    "appended_count": 8,
+    "batches": [
+      "2027-01-02"
+    ],
+    "candidates": [
+      {
+        "action": "pinned",
+        "inn": "clotrimazole",
+        "pinned_max": 15,
+        "published_date": "2026-12-31",
+        "setid": "0bc4b876-ddee-4f03-b44f-544348739a26",
+        "title": "CLOTRIMAZOLE LOZENGE [HIKMA PHARMACEUTICALS USA INC.]",
+        "version": 15
+      },
+      {
+        "action": "pinned",
+        "inn": "bendamustine",
+        "pinned_max": 4,
+        "published_date": "2026-12-31",
+        "setid": "353fdf70-2720-41d3-a6fc-7baf0d793282",
+        "title": "GOBARDEN (BENDAMUSTINE HYDROCHLORIDE) INJECTION, SOLUTION [AVYXA PHARMA, LLC]",
+        "version": 4
+      },
+      {
+        "action": "fetch",
+        "inn": "amoxicillin",
+        "pinned_max": 2,
+        "published_date": "2027-01-01",
+        "setid": "5002cce4-0abc-4446-888c-47396549d4da",
+        "title": "AMOXICILLIN CAPSULE [CHARTWELL RX, LLC]",
+        "version": 3
+      },
+      {
+        "action": "fetch",
+        "inn": "levodopa",
+        "pinned_max": 12,
+        "published_date": "2027-01-01",
+        "setid": "5217a6ec-cc26-4acc-b2da-17f6545c3b60",
+        "title": "CARBIDOPA AND LEVODOPA TABLET, EXTENDED RELEASE [ACCORD HEALTHCARE, INC.]",
+        "version": 13
+      },
+      {
+        "action": "fetch",
+        "inn": "insulin-glargine",
+        "pinned_max": 7,
+        "published_date": "2027-01-01",
+        "setid": "5328761e-59d3-ca7a-e063-6394a90ae810",
+        "title": "LANGLARA (INSULIN GLARGINE-ALDY) INJECTION, SOLUTION [LANEXA BIOLOGICS, LLC]",
+        "version": 8
+      },
+      {
+        "action": "fetch",
+        "inn": "diclofenac",
+        "pinned_max": 2,
+        "published_date": "2027-01-01",
+        "setid": "698690a7-4978-4457-b123-0a670bbab481",
+        "title": "DICLOFENAC POTASSIUM CAPSULE, LIQUID FILLED [LEADING PHARMA, LLC]",
+        "version": 3
+      },
+      {
+        "action": "fetch",
+        "inn": "cyclosporine",
+        "pinned_max": 16,
+        "published_date": "2027-01-01",
+        "setid": "7224d810-bb96-4682-a942-3355e6e8061a",
+        "title": "RESTASIS MULTIDOSE (CYCLOSPORINE) EMULSION [ALLERGAN, INC.]",
+        "version": 17
+      },
+      {
+        "action": "fetch",
+        "inn": "levonorgestrel",
+        "pinned_max": 22,
+        "published_date": "2027-01-01",
+        "setid": "aaf0eb2a-f88a-4f26-a445-0fd30176c326",
+        "title": "LILETTA (LEVONORGESTREL) INTRAUTERINE DEVICE [ALLERGAN, INC.]",
+        "version": 23
+      },
+      {
+        "action": "pinned",
+        "inn": "argatroban",
+        "pinned_max": 4,
+        "published_date": "2026-12-31",
+        "setid": "d9b975bd-e3f4-466e-96ca-7bef7899506d",
+        "title": "ARGATROBAN INJECTION, SOLUTION [EUGIA US LLC]",
+        "version": 4
+      },
+      {
+        "action": "fetch",
+        "inn": "oseltamivir",
+        "pinned_max": 45,
+        "published_date": "2027-01-01",
+        "setid": "ee3c9555-60f2-4f82-a760-11983c86e97b",
+        "title": "TAMIFLU (OSELTAMIVIR PHOSPHATE) CAPSULE TAMIFLU (OSELTAMIVIR PHOSPHATE) POWDER, FOR SUSPENSION [GENENTECH, INC.]",
+        "version": 48
+      },
+      {
+        "action": "fetch",
+        "inn": "clomipramine",
+        "pinned_max": 10,
+        "published_date": "2027-01-01",
+        "setid": "fa0d4de8-c96e-429d-a65c-928afbf46863",
+        "title": "CLOMIPRAMINE HYDROCHLORIDE CAPSULE [LEADING PHARMA, LLC]",
+        "version": 12
+      }
+    ],
+    "commits": 47934,
+    "head_after": "b2c4f37f119ba475cc829b0c8377e49415e98430",
+    "head_before": "08132de5fdecd3d822a00607fadcdf71bbc9fcd4",
+    "listing": {
+      "db_published_date": "Jan 01, 2027 09:00:38PM EST",
+      "from": "2026-12-31",
+      "pages": 10,
+      "rows": 912,
+      "total_elements": 912
+    },
+    "not_committed": [],
+    "problems": {},
+    "record_to": "2027-01-01",
+    "record_to_before": "2026-12-31",
+    "retired": []
+  }
+}
